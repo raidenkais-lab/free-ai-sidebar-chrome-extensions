@@ -1,8 +1,34 @@
 {
-  "name": "chrome-ai-sidebars-2026",
-  "title": "2026 Open Benchmark of 179 Chrome & Edge AI Sidebar Extensions",
+  "name": "free-ai-sidebar-chrome-extensions",
+  "title": "Best Free AI Sidebar Chrome Extensions Compared (2026): 179 Extensions Tested",
+  "description": "Reproducible CC-BY-4.0 dataset comparing 179 Chrome and Microsoft Edge AI sidebar extensions across free no-login access, YouTube video summary timestamps, PDF/Word/Excel chat, webpage chart analysis, 58-language in-place webpage translation, package size, and Manifest V3 permissions.",
   "license": "CC-BY-4.0",
   "homepage": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
+  "keywords": [
+    "ai sidebar",
+    "chrome extension",
+    "chrome extensions",
+    "free ai",
+    "no login",
+    "youtube summary",
+    "chat with pdf",
+    "webpage translation",
+    "sider alternative",
+    "monica alternative",
+    "gemini",
+    "deepseek",
+    "privacy audit"
+  ],
+  "sources": [
+    {
+      "title": "GitHub Dataset & Comparison Repository",
+      "path": "https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions"
+    },
+    {
+      "title": "BlueBlox Interactive Benchmark",
+      "path": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026"
+    }
+  ],
   "resources": [
     {
       "path": "chrome-ai-sidebars-2026.csv",

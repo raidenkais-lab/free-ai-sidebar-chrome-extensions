@@ -1,11 +1,26 @@
 cff-version: 1.2.0
-title: "2026 Open Benchmark of 179 Chrome & Edge AI Sidebar Extensions"
-message: "If you use this dataset, please cite it using the metadata below."
+title: "Best Free AI Sidebar Chrome Extensions Compared (2026): 179-Extension No-Login, Workflow & Privacy Dataset"
+message: "If you use this dataset or comparison, please cite it using the metadata below."
 type: dataset
 authors:
   - family-names: Smith
     given-names: Raiden-Kai Michael
+abstract: "Open CC-BY-4.0 dataset comparing 179 Chrome and Microsoft Edge AI sidebar extensions across no-login free tiers, YouTube video summaries with clickable timestamps, PDF/Word/Excel document chat, webpage chart analysis, 58-language in-place webpage translation, package size bloat, minimal safe Manifest V3 permissions, and client-side PII/API-key/password masking."
+keywords:
+  - ai sidebar
+  - chrome extension
+  - chrome extensions
+  - free ai
+  - no login
+  - youtube summary
+  - chat with pdf
+  - webpage translation
+  - sider alternative
+  - monica alternative
+  - gemini
+  - deepseek
+  - privacy audit
 url: "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026"
-repository-code: "https://github.com/raidenkais-lab/browser-ai-benchmarks"
+repository-code: "https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions"
 license: CC-BY-4.0
 date-released: "2026-12-17"

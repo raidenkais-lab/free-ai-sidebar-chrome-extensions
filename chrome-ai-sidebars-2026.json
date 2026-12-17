@@ -1,9 +1,10 @@
 {
-  "dataset": "2026 Open Benchmark of 179 Chrome & Edge AI Sidebar Extensions",
+  "dataset": "Best Free AI Sidebar Chrome Extensions Compared (2026): 179 Extensions Tested",
   "license": "CC-BY-4.0",
   "maintainer": "Raiden-Kai Michael Smith (BlueBlox AI Sidebar)",
+  "repositoryUrl": "https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions",
   "canonicalUrl": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
-  "snapshotDate": "2026-12-16",
+  "snapshotDate": "2026-12-17",
   "summaryMetrics": {
     "rivalExtensionsAudited": 179,
     "medianBundleSizeKb": 1628,
