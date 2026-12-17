@@ -1,0 +1,18 @@
+{
+  "name": "chrome-ai-sidebars-2026",
+  "title": "2026 Open Benchmark of 179 Chrome & Edge AI Sidebar Extensions",
+  "license": "CC-BY-4.0",
+  "homepage": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
+  "resources": [
+    {
+      "path": "chrome-ai-sidebars-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "path": "chrome-ai-sidebars-2026.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
