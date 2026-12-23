@@ -31,14 +31,40 @@
   ],
   "resources": [
     {
+      "name": "chrome-ai-sidebars-2026-census-csv",
       "path": "chrome-ai-sidebars-2026.csv",
       "format": "csv",
-      "mediatype": "text/csv"
+      "mediatype": "text/csv",
+      "description": "180-row tabular census (BlueBlox rank 0 + 179 audited Chrome Web Store AI extensions)."
     },
     {
+      "name": "chrome-ai-sidebars-2026-census-json",
       "path": "chrome-ai-sidebars-2026.json",
       "format": "json",
-      "mediatype": "application/json"
+      "mediatype": "application/json",
+      "description": "Structured JSON mirror of the 179-extension census and summary metrics."
+    },
+    {
+      "name": "chrome-ai-sidebars-2026-deep14-csv",
+      "path": "data/chrome_ai_sidebars_2026_deep14.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "14-extension deep audit (CRX3 binary size, MV3 permissions, 40-msg/day annual cost, and live AI crawler HTTP statuses)."
+    },
+    {
+      "name": "chrome-ai-sidebars-2026-deep14-json",
+      "path": "data/chrome_ai_sidebars_2026_deep14.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Structured JSON version of the 14-extension deep audit."
+    },
+    {
+      "name": "census-179-extended-signals",
+      "path": "data/census_179_extended_signals.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Extended 179-CRX decompiled permission, SERP overlay, review pre-gate, uninstall PII, uncompressed size, and 167-domain AI crawler signals."
     }
-  ]
+  ],
+  "version": "2026.12.22"
 }

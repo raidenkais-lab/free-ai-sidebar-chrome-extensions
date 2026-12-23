@@ -1,4 +1,3 @@
-Creative Commons Attribution 4.0 International (CC-BY-4.0)
-https://creativecommons.org/licenses/by/4.0/
-
-Copyright (c) 2026 Raiden-Kai Michael Smith (BlueBlox - https://blueblox.global)
+Dual License:
+- Dataset files, CSV/JSON tables, prompts, and documentation: Creative Commons Attribution 4.0 International (CC-BY-4.0) https://creativecommons.org/licenses/by/4.0/
+- Audit scripts under /scripts: MIT License (c) 2026 Raiden-Kai Michael Smith (BlueBlox)

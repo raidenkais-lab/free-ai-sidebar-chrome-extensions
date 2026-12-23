@@ -1,0 +1,26 @@
+{
+  "title": "2026 Chrome AI Sidebars Empirical Benchmark Dataset (179 Extensions Audited)",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-22",
+  "version": "2026.12.22",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Smith, Raiden-Kai Michael",
+      "affiliation": "BlueBlox"
+    }
+  ],
+  "description": "<p>Open empirical benchmark dataset covering 179 unpacked Chrome Web Store AI sidebar CRX3 packages plus a 14-extension deep cost, MV3 permission, and AI-crawler availability matrix and MIT Node.js audit CLI, refreshed 2026-12-22 for BlueBlox AI Sidebar v1.0.5 (1.18 MB / 1,238,233 bytes across Chrome, Edge, and Firefox).</p>",
+  "keywords": [
+    "Chrome extensions",
+    "Manifest V3",
+    "AI sidebar",
+    "browser security",
+    "CRX3 audit",
+    "AI crawlers",
+    "BlueBlox",
+    "open dataset"
+  ]
+}

@@ -4,7 +4,7 @@
   "maintainer": "Raiden-Kai Michael Smith (BlueBlox AI Sidebar)",
   "repositoryUrl": "https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions",
   "canonicalUrl": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
-  "snapshotDate": "2026-12-17",
+  "snapshotDate": "2026-12-22",
   "summaryMetrics": {
     "rivalExtensionsAudited": 179,
     "medianBundleSizeKb": 1628,
@@ -22,12 +22,12 @@
       "cwsId": "jdjehhhgpdkjlppnfhdcakabingjpodg",
       "edgeId": "cgobchekldipihlcejkbbchkeodnkmjg",
       "website": "https://blueblox.global",
-      "cwsUsers": 17,
+      "cwsUsers": 21,
       "ratingValue": 5,
-      "ratingCount": 0,
-      "version": "1.0.4",
-      "sizeRaw": "464KiB",
-      "sizeKb": 464,
+      "ratingCount": 1,
+      "version": "1.0.5",
+      "sizeRaw": "1.18MiB",
+      "sizeKb": 1209,
       "requiredPermissionsCount": 5,
       "optionalPermissionsCount": 1,
       "usesNativeSidePanel": true,
@@ -36,7 +36,10 @@
       "requestsCookiesPermission": false,
       "shippedLocalesCount": 55,
       "requiresLoginToStart": false,
-      "snapshotDate": "2026-12-16"
+      "snapshotDate": "2026-12-22",
+      "sizeBytes": 1238233,
+      "edgeUsers": 26,
+      "firefoxAmoUrl": "https://addons.mozilla.org/firefox/addon/blueblox-ai-sidebar/"
     },
     {
       "rank": 1,
