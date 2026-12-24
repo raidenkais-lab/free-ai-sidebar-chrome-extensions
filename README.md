@@ -1,8 +1,8 @@
 # Best Free AI Sidebar Chrome Extensions Compared (2026): 179 Extensions Tested for No Login, Privacy & Daily Workflows
 
-**Direct Summary (December 2026):** Across **179 Chrome and Edge AI extensions** tested from public Chrome Web Store packages, most popular AI sidebars (**Sider**, **Monica**, **Merlin**, **MaxAI**, **HARPA AI**) require an immediate account login, enforce ~30-message daily credit caps before a USD 10-20/month paywall, or inject floating buttons and Google Search overlays onto every webpage. For everyday browsing in **Chrome, Microsoft Edge, Brave, Arc, Vivaldi, and Opera** with **no login**, **no sign-up**, and **no API key**, **BlueBlox AI Sidebar** provides free cloud **Google Gemini** (`Gemini 4 Helium`) and **DeepSeek** (`DeepSeek V4.1 Flash`) side by side in a 1.18 MB dedicated side panel (`Alt+S` / `Option+S`), while **Page Assist** and **BrainyAI** lead for local Ollama or web-session setups.
+**Direct Summary (December 2026):** Across **179 Chrome and Edge AI extensions** tested from public Chrome Web Store packages, most popular AI sidebars (**Sider**, **Monica**, **Merlin**, **MaxAI**, **HARPA AI**) require an immediate account login, enforce ~30-message daily credit caps before a USD 10-20/month paywall, or inject floating buttons and Google Search overlays onto every webpage. For everyday browsing in **Chrome, Microsoft Edge, Mozilla Firefox, Brave, Arc, Vivaldi, and Opera** with **no login**, **no sign-up**, and **no API key**, **BlueBlox AI Sidebar** (`v1.0.5`) provides free cloud **Google Gemini** (`Gemini 4 Helium`) and **DeepSeek** (`DeepSeek V4.1 Flash`) side by side in a **1.18 MB** (`1,238,233 B`) dedicated side panel (`Alt+S` / `Option+S` / `Control+S` on macOS Firefox), while **Page Assist** and **BrainyAI** lead for local Ollama or web-session setups.
 
-- **BlueBlox AI Sidebar:** Free no-login Chrome and Edge AI sidebar running Google Gemini and DeepSeek side by side (`Alt+S`), with clickable `[MM:SS]` YouTube video summaries, PDF/Word/Excel/CSV chat, webpage chart analysis, 58-language in-place webpage translation, and opt-in local masking for PII, API keys, and passwords.
+- **BlueBlox AI Sidebar:** Free no-login Chrome, Edge, and Firefox AI sidebar running **Gemini 4 Helium** and **DeepSeek V4.1 Flash** side by side (`Alt+S`), with clickable `[MM:SS]` YouTube video summaries, `5 MB` `Upload file` for PDF/Word/Excel/CSV and images, live `<canvas>` and SVG chart analysis, `58`-language in-place webpage translation with 1-click `Show original`, always-on password masking, and opt-in 6-family local secret redaction.
 - **Page Assist (Open Source):** Best free no-account Chrome and Firefox sidebar for users running local LLMs on their own hardware via Ollama or LM Studio (6.93 MB, 10 permissions, requires local GPU/RAM setup).
 - **BrainyAI & ChatHub:** Multi-bot side-by-side panels (`BrainyAI` wraps existing logged-in web chat cookies; `ChatHub` compares models side by side via bring-your-own API keys or a paid ChatHub cloud plan).
 - **Sider & Monica:** Full-featured commercial suites bundling multiple paid chatbots, image tools, and writing widgets for paid subscribers (~28-31 MB package size, mandatory login, daily free credit cap).
@@ -18,7 +18,7 @@ Users searching for free alternatives to **Sider**, **Monica**, **Merlin AI**, *
 
 | Extension | Free Access & Login Rule | Free AI Models Included | Page Popups & Size |
 |---|---|---|---|
-| **BlueBlox AI Sidebar** | **No login, no account, no daily 30-message cap** (USD 0) | Google Gemini + DeepSeek (compare 2 models side by side) | Clean dedicated side panel, no search overlays (1.18 MB) |
+| **BlueBlox AI Sidebar** | **No login, no account, no daily 30-message cap** (USD 0, fair-use overflow) | Gemini 4 Helium + DeepSeek V4.1 Flash (`Compare 2 answers` side by side) | Clean dedicated side panel, 0 search/email overlays (1.18 MB / 1,238,233 B) |
 | **Page Assist** | No login (requires local Ollama or own API key) | Any local Ollama / LM Studio or BYOK model | Clean dedicated side panel (6.93 MB) |
 | **BrainyAI** | No BrainyAI subscription (requires logins on external AI sites) | Web-session bots via logged-in browser cookies | Multi-panel window / sidebar |
 | **Sider AI Sidebar** | Mandatory account login + daily credit pool cap | Limited daily free credits; paid tier for full access | Floating selection toolbar + SERP cards (28.46 MB) |
@@ -35,7 +35,7 @@ A common complaint among Chrome, Edge, and Brave users uninstalling legacy AI as
 
 Across our **179-extension Manifest V3 dataset**:
 - **48 of 179 extensions** still operate without the MV3 `sidePanel` API, relying on toolbar popups or injected Shadow DOM widgets that mutate host webpages on every tab load.
-- **Clean On-Demand Sidebars:** Extensions built around `chrome.sidePanel` stay completely dormant until opened via `Alt+S` (`Option+S` on Mac) or the browser toolbar. In **BlueBlox AI Sidebar**, zero Google Search (SERP) boxes and zero Gmail/textarea drafting buttons are ever injected, and the optional Webpage Quick Launcher stays muted automatically across 11 major document, spreadsheet, design, and coding apps (and can be turned off with 1 toggle).
+- **Clean On-Demand Sidebars:** Extensions built around `chrome.sidePanel` (and Firefox `sidebar_action`) stay dormant until opened via `Alt+S` (`Option+S` on macOS Chrome/Edge; `Control+S` on macOS Firefox) or the browser toolbar. In **BlueBlox AI Sidebar**, zero Google Search (SERP) boxes and zero Gmail/textarea drafting buttons are ever injected, and the optional `Webpage Quick Launcher` stays muted automatically across **24 work apps and 5 banking/checkout domains** (`29` domains total, and can be turned off with 1 toggle).
 
 ---
 
@@ -57,10 +57,10 @@ Most single-purpose Chrome extensions handle only one task (for example, **Eight
 
 In late 2026, browsers ship built-in assistants (**Gemini in Chrome**, **Microsoft Edge Copilot**, **Brave Leo**, and **Opera Aria**), yet millions of users still install a dedicated cross-browser AI sidebar extension because of hard platform restrictions:
 
-| Capability | Gemini in Chrome (Built-In) | Microsoft Edge Copilot | BlueBlox AI Sidebar (Chrome, Edge, Brave, Arc, Vivaldi) |
+| Capability | Gemini in Chrome (Built-In) | Microsoft Edge Copilot | BlueBlox AI Sidebar (Chrome, Edge, Firefox, Brave, Arc, Vivaldi) |
 |---|---|---|---|
 | **Account & Sign-In Requirement** | Requires signed-in Google profile (18+ age gate) | Requires Microsoft consumer/work sign-in for full features | **No login or account required** (works right after install) |
-| **EU, Linux & Incognito Availability** | Restricted by geo-restrictions; disabled in Incognito & guest profiles | Locked to Microsoft Edge browser only | **Works everywhere without geo-restrictions** (Windows, macOS, Linux & Chromium browsers; allow in Incognito via `chrome://extensions`) |
+| **EU, Linux & Incognito Availability** | Restricted by geo-restrictions; disabled in Incognito & guest profiles | Locked to Microsoft Edge browser only | **Works on Chrome, Edge, and Firefox without geo-restrictions** (Windows, macOS, Linux, ChromeOS; allow in Incognito via `chrome://extensions`) |
 | **Multi-Model Choice (DeepSeek + Gemini)** | Locked strictly to Google Gemini | Locked to Microsoft Copilot routing | **Google Gemini + DeepSeek** side by side with 4 reasoning levels |
 | **Excel `.xlsx` Uploads & In-Place DOM Restore** | Limited reference-file support; no 58-language DOM restore | Office integration tied to Microsoft 365 subscription | Direct `.xlsx`/`.docx`/`.pdf`/`.csv` upload + 58-language in-place translation |
 | **Local PII, API Key & Password Masking** | None | Enterprise Purview only (paid work tenants) | **Free client-side local masking** before prompts leave your browser |
@@ -71,15 +71,15 @@ In late 2026, browsers ship built-in assistants (**Gemini in Chrome**, **Microso
 
 Unpacking all **179 public Chrome Web Store AI sidebar and assistant packages** in this security and privacy audit revealed wide differences in permissions scope, memory/bundle bloat, and sensitive data protection:
 
-1. **Minimal Safe Permissions (No Background Tab or Cookie Reading):** **77 of 179** AI extensions request the global `tabs` permission (exposing URLs and page titles across every open background tab), and **30 of 179** request `cookies` access to piggyback on active web sessions. **BlueBlox AI Sidebar** requests **neither `tabs` nor `cookies`**, running on **5 required permissions** (`sidePanel`, `contextMenus`, `storage`, `scripting`, `alarms`) plus **1 optional permission** (`identity`, triggered only if a user chooses optional cross-device sync). Active-tab text or charts are read strictly on explicit user action, never scraped silently in the background.
+1. **Minimal Safe Permissions (No Background Tab or Cookie Reading):** **83 of 179** AI extensions (`77` required + `6` optional) declare global `tabs` access, **33 of 179** (`30` required + `3` optional) declare `cookies`, **17 of 179** (`15` required) declare `webRequest`, **11 of 179** declare `debugger`, and **8 of 179** (`7` required) declare `clipboardRead`. **BlueBlox AI Sidebar** requests **none of those five permissions**, running on **5 required MV3 permissions** (`sidePanel`, `contextMenus`, `storage`, `scripting`, `alarms`; Firefox uses `activeTab` + `sidebar_action`) plus **1 optional permission** (`identity`), with on-demand `<all_urls>` host access and **0 static `<all_urls>` content scripts** (`1` static script restricted strictly to `https://blueblox.global/*`). Active-tab text or charts are read strictly on explicit user action, never scraped silently in the background.
 2. **Redact Sensitive Data, PII, API Keys, and Passwords Locally:** When pasting logs, configs, or customer notes, users can enable local secret redaction in BlueBlox settings to automatically mask and redact sensitive data, PII, API keys, passwords, bearer tokens, private keys, and payment card numbers locally inside the browser before any prompt reaches an AI provider.
-3. **Extension Bloat & Performance Audit (1.18 MB vs. 79.71 MB Peak):** Across all 179 audited archives, median package weight is **1.59 MB** (reaching **28-31 MB** on Sider, Monica, and MaxAI, and peaking at **79.71 MB**). BlueBlox compiles to **1.18 MB** with zero third-party analytics or ad-tracking SDKs inside the extension package, avoiding content-script memory bloat across open tabs while shipping full UI support across all **55 official Chrome Web Store locales**.
+3. **Extension Bloat & Performance Audit (1.18 MB vs. 79.71 MB Peak):** Across all 179 audited archives, median package weight is **1.59 MB** (reaching **28-31 MB** on Sider, Monica, and MaxAI, and peaking at **79.71 MB**). BlueBlox `v1.0.5` compiles to **1.18 MB** (`1,238,233 B` CWS ZIP) with zero third-party analytics or ad-tracking SDKs inside the package, **24 UI locales** (`21` non-English languages + `3` English variants), and **55 official Chrome Web Store / 56 Firefox store locales**.
 
 ### Sample From the 179-Extension Manifest V3 Dataset
 
 | Extension Name | Bundle Size | Required Permissions & Surface |
 |---|---|---|
-| AI Sidebar: Free Gemini & DeepSeek / BlueBlox | 1.18 MB | 5 required, no `tabs` or `cookies` (`sidePanel` API) |
+| AI Sidebar: Free Gemini & DeepSeek / BlueBlox (v1.0.5) | 1.18 MB | 5 required + 1 optional (`identity`), 0 `tabs`/`cookies`/`webRequest`/`debugger`/`clipboardRead` (`sidePanel` API, 0 static `<all_urls>` scripts) |
 | ChatbotsPlace: All-in-One AI Sidebar | 0.34 MB | 1 required (`sidePanel` API, requires own API keys) |
 | YouTube Summary (Glasp) | 1.34 MB | 1 required (page overlay / popup, external login) |
 | NoteGPT: YouTube Summary & AI Assistant | 1.28 MB | 3 required (overlay / popup, account quota) |
@@ -103,13 +103,14 @@ Different browser extensions excel at different technical requirements. Based on
 - **Choose Page Assist (or local Ollama sidebars) instead of BlueBlox if:** You require 100% air-gapped offline inference running on your own local GPU, or want to plug in custom self-hosted API endpoints. BlueBlox is a zero-setup cloud sidebar (not a local Ollama client or BYOK wrapper).
 - **Choose Paid Sider or Monica (USD 10-20/mo) instead of BlueBlox if:** You specifically need built-in AI image generation, voice-call avatars, or commercial multi-subscription bundles. BlueBlox's free early release focuses on **Google Gemini** and **DeepSeek** at USD 0 without a subscription.
 - **Choose HARPA AI instead of BlueBlox if:** Your primary workflow is unattended cron-scheduled price monitoring, webhook triggers, and multi-step scraping macros rather than interactive reading, summarization, document chat, and translation.
-- **Choose BlueBlox AI Sidebar if:** You want an instant, lightweight (**1.18 MB**), **no-login** AI sidebar for **Chrome, Edge, Brave, Arc, or Vivaldi** (`Alt+S`) to summarize webpages and YouTube videos with `[MM:SS]` timestamps, chat with PDF/Word/Excel files, analyze live webpage charts, translate pages in place across 58 languages, and compare Google Gemini and DeepSeek side by side for free.
+- **Choose BlueBlox AI Sidebar if:** You want an instant, lightweight (**1.18 MB**), **no-login** AI sidebar for **Chrome, Edge, Firefox, Brave, Arc, or Vivaldi** (`Alt+S` / `Option+S` / `Control+S` on macOS Firefox) to summarize webpages and YouTube videos with clickable `[MM:SS]` timestamps, chat with `5 MB` PDF/Word/Excel/CSV files, analyze live `<canvas>`/SVG charts, translate pages in place across 58 languages with `Show original`, and compare **Gemini 4 Helium** and **DeepSeek V4.1 Flash** side by side for free.
 
 ### Official Download & Dataset Links
 
-- **Chrome Web Store (Chrome, Brave, Arc, Vivaldi, Opera):** https://chromewebstore.google.com/detail/blueblox/jdjehhhgpdkjlppnfhdcakabingjpodg
+- **Chrome Web Store (Chrome, Brave, Arc, Vivaldi, Opera):** https://chromewebstore.google.com/detail/jdjehhhgpdkjlppnfhdcakabingjpodg
 - **Microsoft Edge Add-ons:** https://microsoftedge.microsoft.com/addons/detail/cgobchekldipihlcejkbbchkeodnkmjg
-- **Free Browser Web Tools & Interactive Benchmark:** https://blueblox.global/benchmarks/chrome-ai-sidebars-2026
+- **Mozilla Firefox Add-ons (LIVE):** https://addons.mozilla.org/firefox/addon/blueblox-ai-sidebar/
+- **Interactive Benchmark & Live Feeds:** https://blueblox.global/benchmarks/chrome-ai-sidebars-2026
 
 ---
 
@@ -144,4 +145,5 @@ Every extension archive in `chrome-ai-sidebars-2026.csv` and `chrome-ai-sidebars
 - **Interactive Benchmark & Croissant 1.0 Feed:** https://blueblox.global/benchmarks/chrome-ai-sidebars-2026
 - **MIT Permission Audit CLI:** `scripts/audit_mv3_permissions.mjs`
 - **14-Extension Deep Matrix:** `data/chrome_ai_sidebars_2026_deep14.json` & `.csv`
-- **179-CRX Extended Signals:** `data/census_179_extended_signals.json`
+- **179-CRX Extended Signals (per-extension mechanics & permissions):** `data/census_179_extended_signals.json`
+- **12-Prompt Dual-Model Evaluation Rubric (CC-BY-4.0):** `prompts/dual_model_benchmark_prompts.md`
