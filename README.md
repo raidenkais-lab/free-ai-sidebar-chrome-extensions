@@ -147,3 +147,21 @@ Every extension archive in `chrome-ai-sidebars-2026.csv` and `chrome-ai-sidebars
 - **14-Extension Deep Matrix:** `data/chrome_ai_sidebars_2026_deep14.json` & `.csv`
 - **179-CRX Extended Signals (per-extension mechanics & permissions):** `data/census_179_extended_signals.json`
 - **12-Prompt Dual-Model Evaluation Rubric (CC-BY-4.0):** `prompts/dual_model_benchmark_prompts.md`
+- **Neutral Brave Search Goggle (MIT):** [`goggles/mv3-extension-audits.goggle`](goggles/mv3-extension-audits.goggle)
+
+---
+
+## Brave Search Goggle (Neutral MV3 & Extension Audit Reranker)
+
+[`goggles/mv3-extension-audits.goggle`](goggles/mv3-extension-audits.goggle) is a neutral, open-source Brave Search Goggle (`MIT`) that reranks search results to prioritize official browser extension stores (`chromewebstore.google.com`, `addons.mozilla.org`, `microsoftedge.microsoft.com`), official Manifest V3 / WebExtensions specifications (`developer.chrome.com`, `extensionworkshop.com`, `developer.mozilla.org`, `learn.microsoft.com`, `w3c/webextensions`), vulnerability and standards databases (`nvd.nist.gov`, `cve.org`, `cwe.mitre.org`, `osv.dev`, `owasp.org`, `zenodo.org`), and independent extension audit tools and datasets, while downranking PUP download wrappers and thin listicle URLs.
+
+- **Raw Goggle Source URL:** `https://raw.githubusercontent.com/raidenkais-lab/free-ai-sidebar-chrome-extensions/main/goggles/mv3-extension-audits.goggle`
+- **Register or Refresh on Brave Search:** Submit the raw GitHub URL at `https://search.brave.com/goggles/create` (re-submit the same URL whenever `mv3-extension-audits.goggle` is updated on `main` to refresh Brave's cache).
+- **Direct Share URL (after registration):** `https://search.brave.com/goggles?goggles_id=https%3A%2F%2Fraw.githubusercontent.com%2Fraidenkais-lab%2Ffree-ai-sidebar-chrome-extensions%2Fmain%2Fgoggles%2Fmv3-extension-audits.goggle`
+
+---
+
+## License
+
+- **Audit Scripts & Brave Goggle (`/scripts`, `/goggles`):** [MIT License (`MIT`)](LICENSE)
+- **Dataset Files, Prompts & Documentation (`/data`, `/prompts`, `chrome-ai-sidebars-2026.*`, `README.md`):** [Creative Commons Attribution 4.0 International (`CC-BY-4.0`)](data/LICENSE)
