@@ -1,27 +1,18 @@
 cff-version: 1.2.0
-title: "2026 Chrome AI Sidebars Empirical Benchmark Dataset (179 Extensions Audited)"
-message: "If you use this dataset, benchmark rubric, or MV3 audit utility, please cite it using the metadata below."
-type: dataset
+message: "If you use this Chrome AI sidebar MV3 permission dataset or audit CLI, please cite it as below."
+title: "Chrome AI Sidebars 2026: 179-Extension MV3 Permission & Package Size Benchmark"
 version: "2026.12.22"
 date-released: "2026-12-22"
-authors:
-  - family-names: Smith
-    given-names: Raiden-Kai Michael
-    affiliation: BlueBlox
-abstract: "Open CC-BY-4.0 empirical dataset auditing 179 public Chrome Web Store AI sidebar extensions and a 14-extension deep cost/crawler matrix across package binary size, Manifest V3 permissions, native sidePanel adoption, static all_urls script injection, no-login access, YouTube timestamp summaries, 5 MB file uploads, 58-language in-place webpage translation, and AI search crawler availability, paired with a zero-dependency MIT Node.js MV3 permission auditor."
-keywords:
-  - ai sidebar
-  - chrome extension
-  - firefox addon
-  - microsoft edge
-  - manifest v3
-  - browser security
-  - permissions audit
-  - free ai
-  - no login
-  - gemini
-  - deepseek
-  - open dataset
+license: MIT
 url: "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026"
 repository-code: "https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions"
-license: CC-BY-4.0
+authors:
+  - family-names: "Smith"
+    given-names: "Raiden-Kai Michael"
+    email: "support@blueblox.global"
+keywords:
+  - chrome-extension
+  - manifest-v3
+  - ai-sidebar
+  - browser-privacy
+  - benchmark-dataset
