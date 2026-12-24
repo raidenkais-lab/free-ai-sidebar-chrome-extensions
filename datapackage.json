@@ -1,9 +1,28 @@
 {
+  "profile": "tabular-data-package",
   "name": "free-ai-sidebar-chrome-extensions",
   "title": "Best Free AI Sidebar Chrome Extensions Compared (2026): 179 Extensions Tested",
   "description": "Reproducible CC-BY-4.0 dataset comparing 179 Chrome and Microsoft Edge AI sidebar extensions across free no-login access, YouTube video summary timestamps, PDF/Word/Excel chat, webpage chart analysis, 58-language in-place webpage translation, package size, and Manifest V3 permissions.",
-  "license": "CC-BY-4.0",
+  "version": "2026.12.22",
+  "created": "2026-12-22",
   "homepage": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
+  "license": "CC-BY-4.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Raiden-Kai Michael Smith",
+      "role": "author",
+      "organization": "BlueBlox",
+      "email": "support@blueblox.global",
+      "path": "https://blueblox.global/about"
+    }
+  ],
   "keywords": [
     "ai sidebar",
     "chrome extension",
@@ -17,7 +36,15 @@
     "monica alternative",
     "gemini",
     "deepseek",
-    "privacy audit"
+    "privacy audit",
+    "chrome-extensions",
+    "manifest-v3",
+    "ai-sidebar",
+    "crx3-audit",
+    "browser-privacy",
+    "ai-crawlers",
+    "llms-txt",
+    "blueblox"
   ],
   "sources": [
     {
@@ -35,36 +62,298 @@
       "path": "chrome-ai-sidebars-2026.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "180-row tabular census (BlueBlox rank 0 + 179 audited Chrome Web Store AI extensions)."
+      "description": "180-row tabular census (BlueBlox rank 0 + 179 audited Chrome Web Store AI extensions).",
+      "encoding": "utf-8",
+      "bytes": 29376,
+      "hash": "sha256:78653e1c9485285bd2b978b8dad014ed993d3b2d66c01ab8759699a6194505a7",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "primaryKey": "cwsId",
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Census rank order (0 = BlueBlox baseline, 1-179 = audited Chrome Web Store rivals by user count)"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Chrome Web Store extension title"
+          },
+          {
+            "name": "cwsId",
+            "type": "string",
+            "description": "Chrome Web Store 32-character extension ID"
+          },
+          {
+            "name": "website",
+            "type": "string",
+            "description": "Vendor domain or homepage URL"
+          },
+          {
+            "name": "cwsUsers",
+            "type": "integer",
+            "description": "Reported Chrome Web Store user count bucket"
+          },
+          {
+            "name": "ratingValue",
+            "type": "number",
+            "description": "Public Chrome Web Store average star rating"
+          },
+          {
+            "name": "ratingCount",
+            "type": "integer",
+            "description": "Public Chrome Web Store total rating count"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Audited extension version from unpacked CRX3 manifest.json"
+          },
+          {
+            "name": "sizeKb",
+            "type": "integer",
+            "description": "Signed CRX3 archive size in kilobytes"
+          },
+          {
+            "name": "requiredPermissionsCount",
+            "type": "integer",
+            "description": "Count of required Manifest V3 permissions"
+          },
+          {
+            "name": "optionalPermissionsCount",
+            "type": "integer",
+            "description": "Count of optional Manifest V3 permissions"
+          },
+          {
+            "name": "usesNativeSidePanel",
+            "type": "boolean",
+            "description": "Declares Chrome native sidePanel permission"
+          },
+          {
+            "name": "requestsAllUrlsHost",
+            "type": "boolean",
+            "description": "Requests broad all-URLs host permissions"
+          },
+          {
+            "name": "requestsTabsPermission",
+            "type": "boolean",
+            "description": "Requests tabs permission"
+          },
+          {
+            "name": "requestsCookiesPermission",
+            "type": "boolean",
+            "description": "Requests cookies permission"
+          },
+          {
+            "name": "shippedLocalesCount",
+            "type": "integer",
+            "description": "Valid _locales directories count"
+          },
+          {
+            "name": "snapshotDate",
+            "type": "date",
+            "description": "ISO date when the extension CRX3 package was audited"
+          }
+        ]
+      }
     },
     {
       "name": "chrome-ai-sidebars-2026-census-json",
       "path": "chrome-ai-sidebars-2026.json",
       "format": "json",
       "mediatype": "application/json",
-      "description": "Structured JSON mirror of the 179-extension census and summary metrics."
+      "description": "Structured JSON mirror of the 179-extension census and summary metrics.",
+      "encoding": "utf-8",
+      "profile": "data-resource"
     },
     {
       "name": "chrome-ai-sidebars-2026-deep14-csv",
       "path": "data/chrome_ai_sidebars_2026_deep14.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "14-extension deep audit (CRX3 binary size, MV3 permissions, 40-msg/day annual cost, and live AI crawler HTTP statuses)."
+      "description": "14-extension deep audit (CRX3 binary size, MV3 permissions, 40-msg/day annual cost, and live AI crawler HTTP statuses).",
+      "encoding": "utf-8",
+      "bytes": 5196,
+      "hash": "sha256:7094474c11d153e6af72ebfe2b68946ef9035a0dd18d57ea86875960162d72d1",
+      "profile": "tabular-data-resource",
+      "dialect": {
+        "delimiter": ",",
+        "quoteChar": "\"",
+        "doubleQuote": true,
+        "header": true
+      },
+      "schema": {
+        "primaryKey": "id",
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Audit rank order (1-14)"
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Stable slug identifier"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Public extension or browser assistant name"
+          },
+          {
+            "name": "vendor_domain",
+            "type": "string",
+            "description": "Primary vendor domain"
+          },
+          {
+            "name": "cws_id",
+            "type": "string",
+            "description": "Chrome Web Store 32-char ID or native-chrome"
+          },
+          {
+            "name": "version",
+            "type": "string",
+            "description": "Audited extension version"
+          },
+          {
+            "name": "crx_size_mb",
+            "type": "number",
+            "description": "Signed CRX3 archive size in megabytes"
+          },
+          {
+            "name": "mv3_permissions",
+            "type": "integer",
+            "description": "Required Manifest V3 permissions count"
+          },
+          {
+            "name": "optional_permissions",
+            "type": "integer",
+            "description": "Optional Manifest V3 permissions count"
+          },
+          {
+            "name": "native_sidepanel",
+            "type": "boolean",
+            "description": "Declares Chrome native sidePanel permission"
+          },
+          {
+            "name": "static_content_scripts_total",
+            "type": "integer",
+            "description": "Total static content_scripts entries"
+          },
+          {
+            "name": "static_content_scripts_all_urls",
+            "type": "integer",
+            "description": "Broad wildcard static content_scripts entries"
+          },
+          {
+            "name": "shipped_locales",
+            "type": "integer",
+            "description": "Valid _locales directories count"
+          },
+          {
+            "name": "edge_store_live",
+            "type": "boolean",
+            "description": "Official Microsoft Edge Add-ons listing live"
+          },
+          {
+            "name": "firefox_live",
+            "type": "boolean",
+            "description": "Official Mozilla Firefox Add-ons (AMO) listing live"
+          },
+          {
+            "name": "no_login_required",
+            "type": "boolean",
+            "description": "Usable immediately with zero login"
+          },
+          {
+            "name": "free_cap_summary",
+            "type": "string",
+            "description": "Documented free-tier usage allowance"
+          },
+          {
+            "name": "paid_pricing_label",
+            "type": "string",
+            "description": "Public paid pricing tiers"
+          },
+          {
+            "name": "annual_cost_40msgs_low_usd",
+            "type": "integer",
+            "description": "Lower-bound annual USD cost at 40 messages/day"
+          },
+          {
+            "name": "annual_cost_40msgs_high_usd",
+            "type": "integer",
+            "description": "Upper-bound annual USD cost at 40 messages/day"
+          },
+          {
+            "name": "home_http_status",
+            "type": "integer",
+            "description": "Vendor homepage HTTP status code"
+          },
+          {
+            "name": "home_html_kb",
+            "type": "integer",
+            "description": "Raw homepage HTML payload in KB"
+          },
+          {
+            "name": "json_ld_count",
+            "type": "integer",
+            "description": "Schema.org JSON-LD blocks on vendor homepage"
+          },
+          {
+            "name": "oai_searchbot_status",
+            "type": "integer",
+            "description": "HTTP status for OAI-SearchBot"
+          },
+          {
+            "name": "perplexitybot_status",
+            "type": "integer",
+            "description": "HTTP status for PerplexityBot"
+          },
+          {
+            "name": "claudebot_status",
+            "type": "integer",
+            "description": "HTTP status for ClaudeBot"
+          },
+          {
+            "name": "llms_txt_status",
+            "type": "integer",
+            "description": "HTTP status for vendor /llms.txt"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Structured verification and architecture notes"
+          }
+        ]
+      }
     },
     {
       "name": "chrome-ai-sidebars-2026-deep14-json",
       "path": "data/chrome_ai_sidebars_2026_deep14.json",
       "format": "json",
       "mediatype": "application/json",
-      "description": "Structured JSON version of the 14-extension deep audit."
+      "description": "Structured JSON version of the 14-extension deep audit.",
+      "encoding": "utf-8",
+      "profile": "data-resource"
     },
     {
       "name": "census-179-extended-signals",
       "path": "data/census_179_extended_signals.json",
       "format": "json",
       "mediatype": "application/json",
-      "description": "Extended 179-CRX decompiled permission, SERP overlay, review pre-gate, uninstall PII, uncompressed size, and 167-domain AI crawler signals."
+      "description": "Extended 179-CRX decompiled permission, SERP overlay, review pre-gate, uninstall PII, uncompressed size, and 167-domain AI crawler signals.",
+      "encoding": "utf-8",
+      "bytes": 112980,
+      "hash": "sha256:7a974bd0d88e68cb441d21ae40d64ee2e7962cbe195dd2f796d97060f81cbedd",
+      "profile": "data-resource"
     }
-  ],
-  "version": "2026.12.22"
+  ]
 }
