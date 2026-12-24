@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2026 Chrome AI Sidebar 179-CRX3 Census Explorer &amp; MV3 Badge Viewer | BlueBlox</title>
+  <meta name="description" content="Interactive filterable explorer and embeddable MV3 audit badge viewer for the 2026 179-extension Chrome Web Store AI sidebar CRX3 census (CC-BY-4.0 data, MIT CLI)." />
+  <link rel="canonical" href="https://blueblox.global/benchmarks/chrome-ai-sidebars-2026" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='36 90 440 332'%3E%3Crect x='49' y='148' width='216' height='216' rx='28' fill='%232563EB'/%3E%3Crect x='202' y='148' width='216' height='216' rx='28' fill='%23F59E0B' transform='rotate(45 310 256)'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --surface-alt: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --ink-muted: #475569;
+      --cobalt: #1d4ed8;
+      --cobalt-vivid: #2563eb;
+      --cobalt-tint: #eff6ff;
+      --cobalt-border: #bfdbfe;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --amber-border: #fde68a;
+      --emerald: #047857;
+      --emerald-bg: #ecfdf5;
+      --emerald-border: #a7f3d0;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); font-family: var(--font); -webkit-font-smoothing: antialiased; line-height: 1.5; }
+    a { color: var(--cobalt); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 64px; }
+    header.hero { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 20px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+    .brand-row { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; color: var(--ink); margin-bottom: 10px; }
+    .brand-logo { width: 28px; height: 22px; display: block; flex-shrink: 0; }
+    h1 { margin: 0 0 8px; font-size: clamp(24px, 3vw, 34px); letter-spacing: -0.025em; line-height: 1.16; }
+    .subtitle { margin: 0; max-width: 740px; color: var(--ink-muted); font-size: 15px; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; border: 1px solid var(--border-strong); background: var(--bg); color: var(--ink); cursor: pointer; transition: transform 120ms ease, background 120ms ease; }
+    .btn:hover { background: var(--surface); text-decoration: none; }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--cobalt); color: #ffffff; border-color: var(--cobalt); }
+    .btn-primary:hover { background: var(--cobalt-vivid); }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; margin: 22px 0; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+    .kpi-label { font-size: 12px; font-weight: 600; color: var(--ink-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; margin-top: 4px; color: var(--ink); }
+    .kpi-val.cobalt { color: var(--cobalt); }
+    .kpi-sub { font-size: 12px; color: var(--ink-muted); margin-top: 2px; }
+
+    .baseline-bar { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; background: var(--cobalt-tint); border: 1px solid var(--cobalt-border); border-radius: 12px; padding: 14px 18px; margin-bottom: 22px; }
+    .baseline-bar strong { color: var(--ink); }
+    .baseline-meta { font-size: 13px; color: var(--ink-secondary); }
+
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 24px; }
+    .panel-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .panel-title { margin: 0; font-size: 16px; font-weight: 700; }
+    .badge-studio { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(300px, 1.4fr); gap: 18px; align-items: start; }
+    @media (max-width: 820px) { .badge-studio { grid-template-columns: 1fr; } }
+    .badge-preview-box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+    .badge-svg-slot { min-height: 36px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 10px 0 12px; }
+    .code-snippet { width: 100%; font-family: var(--mono); font-size: 12px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--ink); resize: none; }
+    .copy-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; align-items: center; }
+    .copy-status { font-size: 12px; font-weight: 600; color: var(--emerald); }
+
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+    .search-input, .select-input { padding: 9px 12px; border: 1px solid var(--border-strong); border-radius: 8px; font-size: 13px; font-family: var(--font); background: var(--bg); color: var(--ink); }
+    .search-input { flex: 1 1 260px; }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .chip { padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--border-strong); background: var(--bg); color: var(--ink-secondary); cursor: pointer; }
+    .chip.active { background: var(--cobalt); color: #ffffff; border-color: var(--cobalt); }
+    .meta-count { font-size: 13px; color: var(--ink-muted); margin-bottom: 10px; font-variant-numeric: tabular-nums; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    thead th { text-align: left; padding: 11px 12px; background: var(--surface); border-bottom: 1px solid var(--border); font-size: 12px; font-weight: 700; color: var(--ink-secondary); white-space: nowrap; }
+    tbody td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr { cursor: pointer; transition: background 100ms ease; }
+    tbody tr:hover { background: var(--surface); }
+    tbody tr.selected { background: var(--cobalt-tint); }
+    .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .ext-name { font-weight: 600; color: var(--ink); max-width: 290px; }
+    .ext-id { font-family: var(--mono); font-size: 11px; color: var(--ink-muted); margin-top: 2px; }
+    .pill { display: inline-block; padding: 2px 7px; border-radius: 999px; font-size: 11px; font-weight: 600; border: 1px solid var(--border); background: var(--surface); color: var(--ink-secondary); margin: 1px 3px 1px 0; }
+    .pill.ok { background: var(--emerald-bg); border-color: var(--emerald-border); color: var(--emerald); }
+    .pill.warn { background: var(--amber-bg); border-color: var(--amber-border); color: var(--amber); }
+    .pill.slate { background: var(--surface-alt); border-color: var(--border-strong); color: var(--ink); }
+    .status-note { padding: 14px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-size: 13px; color: var(--ink-secondary); margin-bottom: 14px; display: none; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12px; color: var(--ink-muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div>
+        <div class="brand-row">
+          <svg class="brand-logo" viewBox="36 90 440 332" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="bbBlueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3B82F6" />
+                <stop offset="50%" stop-color="#2563EB" />
+                <stop offset="100%" stop-color="#1D4ED8" />
+              </linearGradient>
+              <linearGradient id="bbGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FCD34D" />
+                <stop offset="40%" stop-color="#F59E0B" />
+                <stop offset="100%" stop-color="#D97706" />
+              </linearGradient>
+            </defs>
+            <rect x="49" y="148" width="216" height="216" rx="28" fill="url(#bbBlueGrad)" />
+            <rect x="202" y="148" width="216" height="216" rx="28" fill="url(#bbGoldGrad)" transform="rotate(45 310 256)" />
+          </svg>
+          <span>BlueBlox Open Benchmark</span>
+        </div>
+        <h1>2026 Chrome AI Sidebar 179-CRX3 Census Explorer</h1>
+        <p class="subtitle">
+          Empirical Manifest V3 permission, unpacked binary footprint, native <code>sidePanel</code>, and behavioral signal audit across 179 unpacked Chrome Web Store CRX3 packages (data: CC-BY-4.0; audit CLI: MIT).
+        </p>
+      </div>
+      <div class="hero-links">
+        <a class="btn btn-primary" href="https://blueblox.global/benchmarks/chrome-ai-sidebars-2026" target="_blank" rel="noopener noreferrer">Canonical Report</a>
+        <a class="btn" href="https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions" target="_blank" rel="noopener noreferrer">GitHub Repo (MIT CLI)</a>
+        <a class="btn" href="./census_179_extended_signals.json" target="_blank" rel="noopener noreferrer">Raw 179-CRX JSON</a>
+      </div>
+    </header>
+
+    <section class="kpi-grid" aria-label="Census Summary Metrics">
+      <div class="kpi">
+        <div class="kpi-label">CRX3 Packages Audited</div>
+        <div class="kpi-val cobalt" id="kpiTotal">179</div>
+        <div class="kpi-sub">Public Chrome Web Store packages</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Skip Native sidePanel</div>
+        <div class="kpi-val" id="kpiNoSidePanel">48</div>
+        <div class="kpi-sub">26.8% inject DOM overlays instead</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">Sensitive Perms (tabs / cookies)</div>
+        <div class="kpi-val" id="kpiSensitive">83 / 33</div>
+        <div class="kpi-sub">Plus 17 webRequest, 11 debugger, 8 clipboardRead</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">SERP Overlays / Pre-Gate</div>
+        <div class="kpi-val" id="kpiSignals">13 / 14</div>
+        <div class="kpi-sub">Plus 1 email PII leak in uninstall URL</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">BlueBlox v1.0.5 Baseline</div>
+        <div class="kpi-val cobalt">1.18 MB</div>
+        <div class="kpi-sub">5+1 perms, 0 static &lt;all_urls&gt;, $0 no login</div>
+      </div>
+    </section>
+
+    <section class="baseline-bar" aria-label="BlueBlox Baseline Summary">
+      <div class="baseline-meta">
+        <strong>BlueBlox v1.0.5 Early Release Baseline:</strong>
+        Gemini 4 Helium + DeepSeek V4.1 Flash, $0 Free, Zero Login, 1.18 MB package (24x smaller than Sider 28.46 MB / 91.02 MB unpacked; 26x smaller than Monica 31.19 MB &amp; MaxAI 30.93 MB), 5 required + 1 optional (<code>identity</code>) MV3 permissions, 0 <code>cookies</code>/<code>tabs</code>/<code>webRequest</code>/<code>userScripts</code>/<code>clipboardRead</code>, 29 auto-muted domains, Chrome + Edge + Firefox AMO live.
+      </div>
+      <button type="button" class="btn" id="btnSelectBlueBlox">Inspect BlueBlox Badge</button>
+    </section>
+
+    <section class="panel" aria-label="Embeddable MV3 Audit Badge Viewer">
+      <div class="panel-head">
+        <h2 class="panel-title">Embeddable MV3 Audit Badge Viewer &amp; CC-BY-4.0 Citation</h2>
+        <span class="meta-count" style="margin:0;">Click any row below to generate its badge and Markdown citation</span>
+      </div>
+      <div class="badge-studio">
+        <div class="badge-preview-box">
+          <div style="font-size:12px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.04em;">Selected Extension</div>
+          <div id="badgeTargetName" style="font-size:16px;font-weight:700;margin-top:4px;">BlueBlox AI Sidebar (v1.0.5)</div>
+          <div id="badgeTargetMeta" style="font-size:12px;color:var(--ink-muted);margin-top:2px;">1.18 MB signed | 5+1 MV3 perms | Native sidePanel: Yes | 0 sensitive perms</div>
+          <div class="badge-svg-slot" id="badgeSvgSlot"></div>
+          <div style="font-size:12px;color:var(--ink-muted);">
+            Live SVG endpoint: <code id="badgeUrlDisplay">https://blueblox.global/badge/mv3/blueblox.svg</code>
+          </div>
+        </div>
+        <div>
+          <label for="badgeMarkdown" style="display:block;font-size:12px;font-weight:700;color:var(--ink-secondary);margin-bottom:4px;">Markdown Embed + CC-BY-4.0 Attribution</label>
+          <textarea id="badgeMarkdown" class="code-snippet" rows="3" readonly></textarea>
+          <div class="copy-row">
+            <button type="button" class="btn btn-primary" id="copyMdBtn">Copy Markdown</button>
+            <button type="button" class="btn" id="copyHtmlBtn">Copy HTML</button>
+            <button type="button" class="btn" id="copyCitationBtn">Copy CC-BY-4.0 Row</button>
+            <span class="copy-status" id="copyStatus" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Filterable 179-CRX3 Census Table">
+      <div class="controls">
+        <input id="searchInput" class="search-input" type="search" placeholder="Search 179 extensions by name, CWS ID, or permission (e.g. Sider, cookies, debugger)..." aria-label="Search 179 extensions" />
+        <select id="sortSelect" class="select-input" aria-label="Sort extensions">
+          <option value="users">Sort: Users (High to Low)</option>
+          <option value="uncomp">Sort: Unpacked MB (High to Low)</option>
+          <option value="perms">Sort: Required Perms (High to Low)</option>
+          <option value="name">Sort: Name (A-Z)</option>
+        </select>
+      </div>
+      <div class="chip-row" id="filterChips" role="group" aria-label="Quick permission and signal filters"></div>
+      <div class="status-note" id="loadErrorNote"></div>
+      <div class="meta-count" id="resultCount">Loading ./census_179_extended_signals.json...</div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Extension &amp; CWS ID</th>
+              <th>Users</th>
+              <th>Signed / Unpacked</th>
+              <th>Native sidePanel</th>
+              <th>MV3 Perms</th>
+              <th>Sensitive &amp; Behavioral Signals</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        Published by <strong>Raiden-Kai Michael Smith</strong> (BlueBlox) &middot; Audit Date: 2026-12-23 &middot;
+        Data licensed <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC-BY-4.0</a> &middot;
+        CLI licensed <a href="https://spdx.org/licenses/MIT" target="_blank" rel="noopener noreferrer">MIT</a>.
+      </div>
+      <div>
+        <a href="https://blueblox.global/benchmarks/chrome-ai-sidebars-2026" target="_blank" rel="noopener noreferrer">blueblox.global/benchmarks/chrome-ai-sidebars-2026</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var SENSITIVE_PERMS = ['tabs', 'cookies', 'webRequest', 'debugger', 'clipboardRead', 'userScripts'];
+      var BLUEBLOX_BASELINE = {
+        rank: 0,
+        slug: 'blueblox',
+        cwsId: 'jdjehhhgpdkjlppnfhdcakabingjpodg',
+        name: 'BlueBlox AI Sidebar',
+        version: '1.0.5',
+        users: null,
+        sizeRaw: '1.18 MB',
+        uncompressedTotalMb: 1.18,
+        usesNativeSidePanel: true,
+        permissions: ['sidePanel', 'storage', 'activeTab', 'scripting', 'contextMenus'],
+        optionalPermissions: ['identity'],
+        injectsSerpOverlays: false,
+        hasSentimentPreGateSplit: false,
+        leaksEmailPiiInUninstallUrl: false
+      };
+
+      var FILTERS = [
+        { id: 'all', label: 'All 179' },
+        { id: 'no_sidepanel', label: 'No Native sidePanel (48)' },
+        { id: 'tabs', label: 'tabs (83)' },
+        { id: 'cookies', label: 'cookies (33)' },
+        { id: 'webRequest', label: 'webRequest (17)' },
+        { id: 'debugger', label: 'debugger (11)' },
+        { id: 'clipboardRead', label: 'clipboardRead (8)' },
+        { id: 'serp', label: 'SERP Overlays (13)' },
+        { id: 'pregate', label: 'Review Pre-Gate (14)' }
+      ];
+
+      var state = {
+        records: [],
+        filter: 'all',
+        query: '',
+        sort: 'users',
+        selected: BLUEBLOX_BASELINE
+      };
+
+      function esc(str) {
+        return String(str == null ? '' : str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function toSlug(ext) {
+        if (ext.slug) return ext.slug;
+        var clean = String(ext.name || ext.cwsId || 'extension').toLowerCase().split(/[:\-|(]/)[0].trim();
+        var slug = clean.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+        return slug || String(ext.cwsId || 'extension').slice(0, 12);
+      }
+
+      function allPerms(ext) {
+        return (ext.permissions || []).concat(ext.optionalPermissions || []);
+      }
+
+      function fmtUsers(n) {
+        if (n == null || isNaN(n)) return 'N/A';
+        if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
+        if (n >= 1000) return Math.round(n / 1000) + 'K';
+        return String(n);
+      }
+
+      function buildBadgeSvg(label, value, colorHex) {
+        var lw = Math.max(76, label.length * 6.8 + 18);
+        var vw = Math.max(96, value.length * 6.5 + 18);
+        var tw = Math.round(lw + vw);
+        return (
+          '<svg xmlns="http://www.w3.org/2000/svg" width="' + tw + '" height="24" role="img" aria-label="' + esc(label + ': ' + value) + '">' +
+          '<rect width="' + Math.round(lw) + '" height="24" rx="4" fill="#0F172A"/>' +
+          '<rect x="' + Math.round(lw - 4) + '" width="' + Math.round(vw + 4) + '" height="24" rx="4" fill="' + esc(colorHex) + '"/>' +
+          '<rect x="' + Math.round(lw - 4) + '" width="4" height="24" fill="' + esc(colorHex) + '"/>' +
+          '<g fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle">' +
+          '<text x="' + Math.round(lw / 2) + '" y="16">' + esc(label) + '</text>' +
+          '<text x="' + Math.round(lw + vw / 2) + '" y="16">' + esc(value) + '</text>' +
+          '</g></svg>'
+        );
+      }
+
+      function renderBadgePanel(ext) {
+        state.selected = ext;
+        var slug = toSlug(ext);
+        var perms = ext.permissions || [];
+        var opt = ext.optionalPermissions || [];
+        var sens = allPerms(ext).filter(function (p) { return SENSITIVE_PERMS.indexOf(p) !== -1; });
+        var badgeUrl = 'https://blueblox.global/badge/mv3/' + encodeURIComponent(slug) + '.svg';
+        var reportUrl = 'https://blueblox.global/benchmarks/chrome-ai-sidebars-2026';
+        var valueText = (ext.sizeRaw || (ext.uncompressedTotalMb + ' MB')) + ' | ' + perms.length + (opt.length ? '+' + opt.length : '') + ' perms' + (ext.usesNativeSidePanel ? '' : ' | no sidePanel');
+        var colorHex = sens.length === 0 && ext.usesNativeSidePanel ? '#1D4ED8' : '#B45309';
+
+        document.getElementById('badgeTargetName').textContent = ext.name + (ext.version ? ' (v' + ext.version + ')' : '');
+        document.getElementById('badgeTargetMeta').textContent =
+          (ext.sizeRaw || 'n/a') + ' signed (' + (ext.uncompressedTotalMb || 0) + ' MB unpacked) | ' +
+          perms.length + ' req + ' + opt.length + ' opt perms | Native sidePanel: ' + (ext.usesNativeSidePanel ? 'Yes' : 'No') +
+          ' | Sensitive: ' + (sens.length ? sens.join(', ') : 'None');
+        document.getElementById('badgeSvgSlot').innerHTML = buildBadgeSvg('MV3 Audit', valueText, colorHex);
+        document.getElementById('badgeUrlDisplay').textContent = badgeUrl;
+
+        var md = '[![MV3 Audit: ' + ext.name + '](' + badgeUrl + ')](' + reportUrl + ')';
+        document.getElementById('badgeMarkdown').value = md;
+      }
+
+      function matchesFilter(ext) {
+        var f = state.filter;
+        if (f === 'no_sidepanel') return !ext.usesNativeSidePanel;
+        if (f === 'serp') return Boolean(ext.injectsSerpOverlays);
+        if (f === 'pregate') return Boolean(ext.hasSentimentPreGateSplit);
+        if (f !== 'all') return allPerms(ext).indexOf(f) !== -1;
+        return true;
+      }
+
+      function matchesQuery(ext) {
+        if (!state.query) return true;
+        var q = state.query.toLowerCase();
+        var hay = (ext.name + ' ' + ext.cwsId + ' ' + allPerms(ext).join(' ')).toLowerCase();
+        return hay.indexOf(q) !== -1;
+      }
+
+      function renderTable() {
+        var filtered = state.records.filter(function (ext) {
+          return matchesFilter(ext) && matchesQuery(ext);
+        });
+        filtered.sort(function (a, b) {
+          if (state.sort === 'uncomp') return (b.uncompressedTotalMb || 0) - (a.uncompressedTotalMb || 0);
+          if (state.sort === 'perms') return (b.permissions || []).length - (a.permissions || []).length;
+          if (state.sort === 'name') return String(a.name || '').localeCompare(String(b.name || ''));
+          return (b.users || 0) - (a.users || 0);
+        });
+
+        document.getElementById('resultCount').textContent =
+          'Showing ' + filtered.length + ' of ' + state.records.length + ' audited Chrome Web Store CRX3 packages';
+
+        var tbody = document.getElementById('tableBody');
+        var html = filtered.map(function (ext) {
+          var sens = allPerms(ext).filter(function (p) { return SENSITIVE_PERMS.indexOf(p) !== -1; });
+          var signals = sens.map(function (p) { return '<span class="pill warn">' + esc(p) + '</span>'; });
+          if (ext.injectsSerpOverlays) signals.push('<span class="pill slate">SERP overlay</span>');
+          if (ext.hasSentimentPreGateSplit) signals.push('<span class="pill slate">review pre-gate</span>');
+          if (ext.leaksEmailPiiInUninstallUrl) signals.push('<span class="pill warn">uninstall email PII</span>');
+          if (signals.length === 0) signals.push('<span class="pill ok">0 flagged</span>');
+
+          var selClass = state.selected && state.selected.cwsId === ext.cwsId ? ' class="selected"' : '';
+          return (
+            '<tr data-cws-id="' + esc(ext.cwsId) + '"' + selClass + '>' +
+            '<td class="num">' + esc(ext.rank) + '</td>' +
+            '<td><div class="ext-name">' + esc(ext.name) + '</div><div class="ext-id">' + esc(ext.cwsId) + ' &middot; v' + esc(ext.version || '?') + '</div></td>' +
+            '<td class="num">' + esc(fmtUsers(ext.users)) + '</td>' +
+            '<td class="num"><strong>' + esc(ext.sizeRaw || '?') + '</strong><div class="ext-id">' + esc(ext.uncompressedTotalMb) + ' MB unpacked</div></td>' +
+            '<td>' + (ext.usesNativeSidePanel ? '<span class="pill ok">Native</span>' : '<span class="pill warn">No sidePanel</span>') + '</td>' +
+            '<td class="num">' + esc((ext.permissions || []).length) + ((ext.optionalPermissions || []).length ? ' (+' + esc(ext.optionalPermissions.length) + ' opt)' : '') + '</td>' +
+            '<td>' + signals.join('') + '</td>' +
+            '</tr>'
+          );
+        }).join('');
+        tbody.innerHTML = html;
+      }
+
+      function renderChips() {
+        var row = document.getElementById('filterChips');
+        row.innerHTML = FILTERS.map(function (f) {
+          return '<button type="button" class="chip' + (state.filter === f.id ? ' active' : '') + '" data-filter="' + esc(f.id) + '">' + esc(f.label) + '</button>';
+        }).join('');
+      }
+
+      function copyText(text, label) {
+        var status = document.getElementById('copyStatus');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            status.textContent = label + ' copied';
+          }).catch(function () {
+            status.textContent = 'Copy ready in text box';
+          });
+        } else {
+          status.textContent = 'Copy ready in text box';
+        }
+      }
+
+      document.getElementById('filterChips').addEventListener('click', function (ev) {
+        var btn = ev.target.closest('button[data-filter]');
+        if (!btn) return;
+        state.filter = btn.getAttribute('data-filter') || 'all';
+        renderChips();
+        renderTable();
+      });
+
+      document.getElementById('searchInput').addEventListener('input', function (ev) {
+        state.query = ev.target.value || '';
+        renderTable();
+      });
+
+      document.getElementById('sortSelect').addEventListener('change', function (ev) {
+        state.sort = ev.target.value || 'users';
+        renderTable();
+      });
+
+      document.getElementById('tableBody').addEventListener('click', function (ev) {
+        var tr = ev.target.closest('tr[data-cws-id]');
+        if (!tr) return;
+        var id = tr.getAttribute('data-cws-id');
+        var found = state.records.find(function (r) { return r.cwsId === id; });
+        if (found) {
+          renderBadgePanel(found);
+          renderTable();
+        }
+      });
+
+      document.getElementById('btnSelectBlueBlox').addEventListener('click', function () {
+        renderBadgePanel(BLUEBLOX_BASELINE);
+        renderTable();
+      });
+
+      document.getElementById('copyMdBtn').addEventListener('click', function () {
+        copyText(document.getElementById('badgeMarkdown').value, 'Markdown');
+      });
+
+      document.getElementById('copyHtmlBtn').addEventListener('click', function () {
+        var ext = state.selected || BLUEBLOX_BASELINE;
+        var badgeUrl = document.getElementById('badgeUrlDisplay').textContent;
+        var htmlSnippet = '<a href="https://blueblox.global/benchmarks/chrome-ai-sidebars-2026"><img src="' + badgeUrl + '" alt="MV3 Audit: ' + ext.name + '" /></a>';
+        copyText(htmlSnippet, 'HTML');
+      });
+
+      document.getElementById('copyCitationBtn').addEventListener('click', function () {
+        var ext = state.selected || BLUEBLOX_BASELINE;
+        var row = '| ' + ext.name + ' | ' + (ext.sizeRaw || '') + ' (' + ext.uncompressedTotalMb + ' MB unpacked) | ' +
+          (ext.permissions || []).length + ' req / ' + (ext.optionalPermissions || []).length + ' opt | ' +
+          (ext.usesNativeSidePanel ? 'Yes' : 'No') + ' | Source: BlueBlox 2026 MV3 Census (CC-BY-4.0, https://blueblox.global/benchmarks/chrome-ai-sidebars-2026) |';
+        copyText(row, 'CC-BY-4.0 row');
+      });
+
+      renderChips();
+      renderBadgePanel(BLUEBLOX_BASELINE);
+
+      fetch('./census_179_extended_signals.json')
+        .then(function (resp) {
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          return resp.json();
+        })
+        .then(function (data) {
+          state.records = Array.isArray(data.perExtensionAudit) ? data.perExtensionAudit : [];
+          var p = data.permissionPrevalenceAcross179 || {};
+          var sig = data.crxSignalPrevalenceAcross179 || {};
+          document.getElementById('kpiTotal').textContent = String(state.records.length);
+          document.getElementById('kpiNoSidePanel').textContent = String(state.records.filter(function (x) { return !x.usesNativeSidePanel; }).length);
+          if (p.tabs && p.cookies) {
+            document.getElementById('kpiSensitive').textContent = p.tabs.any + ' / ' + p.cookies.any;
+          }
+          if (sig.injectsSearchEngineSerpOverlays != null && sig.hasSentimentPreGateSplit != null) {
+            document.getElementById('kpiSignals').textContent = sig.injectsSearchEngineSerpOverlays + ' / ' + sig.hasSentimentPreGateSplit;
+          }
+          renderTable();
+        })
+        .catch(function (err) {
+          var note = document.getElementById('loadErrorNote');
+          note.style.display = 'block';
+          note.textContent = 'Unable to fetch ./census_179_extended_signals.json (' + err.message + '). Serve docs/ over HTTP(S) or GitHub Pages to load all 179 rows.';
+          document.getElementById('resultCount').textContent = 'Dataset fetch requires HTTP(S) serving (GitHub Pages).';
+        });
+    })();
+  </script>
+</body>
+</html>
