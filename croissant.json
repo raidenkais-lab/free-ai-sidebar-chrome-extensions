@@ -1,0 +1,870 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "sc": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "2026 Chrome AI Sidebars Empirical Benchmark Dataset",
+  "alternateName": [
+    "blueblox-chrome-ai-sidebars-2026",
+    "chrome-ai-sidebars-2026"
+  ],
+  "description": "Primary-source December 2026 empirical benchmark covering 14 Chrome AI sidebars (13 unpacked signed CRX3 packages plus native Chrome Built-in Gemini) across binary size (1.18 MB BlueBlox v1.0.5 running Gemini 4 Helium & DeepSeek V4.1 Flash up to 31.19 MB), MV3 permissions, static <all_urls> scripts, Edge/Firefox store parity, AI search crawler HTTP codes, and normalized 40-messages/day annual costs.",
+  "url": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
+  "identifier": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026.croissant.json",
+  "version": "2026-12-22",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-22",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "citeAs": "Smith, Raiden-Kai Michael (BlueBlox). (2026, December 22). 2026 Chrome AI Sidebars Empirical Benchmark Dataset (14 Extensions Audited). BlueBlox. https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
+  "keywords": [
+    "Chrome AI sidebar benchmark",
+    "Manifest V3 permissions",
+    "CRX3 bundle size",
+    "AI search crawlers",
+    "Firefox AI sidebar",
+    "BlueBlox"
+  ],
+  "sameAs": [
+    "https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions",
+    "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "BlueBlox",
+    "url": "https://blueblox.global/",
+    "founder": {
+      "@type": "Person",
+      "name": "Raiden-Kai Michael Smith",
+      "url": "https://blueblox.global/author/raiden-kai-smith"
+    }
+  },
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "chrome_ai_sidebars_2026_csv",
+      "name": "chrome_ai_sidebars_2026.csv",
+      "description": "RFC-4180 flat CSV benchmark table (1 header row + 14 audited extensions).",
+      "contentUrl": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "7094474c11d153e6af72ebfe2b68946ef9035a0dd18d57ea86875960162d72d1",
+      "contentSize": "5196 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "chrome_ai_sidebars_2026_json",
+      "name": "chrome_ai_sidebars_2026.json",
+      "description": "Full structured JSON dataset with methodology, summary metrics, and 14 extension rows.",
+      "contentUrl": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026.json",
+      "encodingFormat": "application/json",
+      "sha256": "ec50bdc2dd07c8a4989d2224f9bae5732f6aec5029b100dee8fff70ceea010c0",
+      "contentSize": "20457 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "census_179_2026_csv",
+      "name": "census-179-2026.csv",
+      "description": "RFC-4180 flat CSV table covering 179 decompiled Chrome Web Store AI sidebar CRX3 manifests.",
+      "contentUrl": "https://blueblox.global/benchmarks/census-179-2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "7f7a3534d0a96b3eb5618717a6d9c4f71fb15531cb56c7ccb3d5d0ae954074a0",
+      "contentSize": "41349 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "census_179_2026_json",
+      "name": "census-179-2026.json",
+      "description": "Full structured 179-CRX3 census JSON with permission prevalence, macro crawler stats, and BlueBlox baseline.",
+      "contentUrl": "https://blueblox.global/benchmarks/census-179-2026.json",
+      "encodingFormat": "application/json",
+      "sha256": "905c02ff6d9d83db0426c0512f587fcd57059d0077f982785b668e8d03c88783",
+      "contentSize": "157093 B"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "chrome_ai_sidebars_2026",
+      "name": "chrome_ai_sidebars_2026",
+      "description": "Audited Manifest V3, CRX3 footprint, pricing, and AI crawler records across 14 Chrome AI sidebars.",
+      "key": {
+        "@id": "chrome_ai_sidebars_2026/id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/rank",
+          "name": "rank",
+          "description": "Audit rank order (1-14).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "rank"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/id",
+          "name": "id",
+          "description": "Stable slug identifier for the audited extension.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/name",
+          "name": "name",
+          "description": "Public extension or browser assistant name.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/vendor_domain",
+          "name": "vendor_domain",
+          "description": "Primary vendor domain audited for HTML weight and AI crawlers.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "vendor_domain"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/cws_id",
+          "name": "cws_id",
+          "description": "Official Chrome Web Store 32-char ID (or native-chrome).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "cws_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/version",
+          "name": "version",
+          "description": "Audited extension version from unpacked CRX3 manifest.json.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/crx_size_mb",
+          "name": "crx_size_mb",
+          "description": "Signed CRX3 archive size in megabytes (null for native browser feature).",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "crx_size_mb"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/mv3_permissions",
+          "name": "mv3_permissions",
+          "description": "Count of required Manifest V3 permissions.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "mv3_permissions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/optional_permissions",
+          "name": "optional_permissions",
+          "description": "Count of optional Manifest V3 permissions.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "optional_permissions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/native_sidepanel",
+          "name": "native_sidepanel",
+          "description": "Whether manifest.json declares Chrome native MV3 sidePanel permission.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "native_sidepanel"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/static_content_scripts_total",
+          "name": "static_content_scripts_total",
+          "description": "Total static content_scripts entries declared in manifest.json.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "static_content_scripts_total"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/static_content_scripts_all_urls",
+          "name": "static_content_scripts_all_urls",
+          "description": "Static content_scripts matching <all_urls>, *://*/*, or https://*/*.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "static_content_scripts_all_urls"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/shipped_locales",
+          "name": "shipped_locales",
+          "description": "Number of valid _locales directories packaged inside the archive.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "shipped_locales"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/edge_store_live",
+          "name": "edge_store_live",
+          "description": "Whether an official Microsoft Edge Add-ons listing was verified live.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "edge_store_live"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/firefox_live",
+          "name": "firefox_live",
+          "description": "Whether an official Mozilla Firefox Add-ons (AMO) listing was verified live.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "firefox_live"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/no_login_required",
+          "name": "no_login_required",
+          "description": "Whether the extension works immediately without mandatory account sign-up.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "no_login_required"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/free_cap_summary",
+          "name": "free_cap_summary",
+          "description": "Documented free-tier usage allowance or login requirement.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "free_cap_summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/paid_pricing_label",
+          "name": "paid_pricing_label",
+          "description": "Public paid subscription tiers or pass structure.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "paid_pricing_label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/annual_cost_40msgs_low_usd",
+          "name": "annual_cost_40msgs_low_usd",
+          "description": "Lower-bound estimated annual USD cost at 40 messages/day (1,200/month).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "annual_cost_40msgs_low_usd"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/annual_cost_40msgs_high_usd",
+          "name": "annual_cost_40msgs_high_usd",
+          "description": "Upper-bound estimated annual USD cost at 40 messages/day (1,200/month).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "annual_cost_40msgs_high_usd"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/home_http_status",
+          "name": "home_http_status",
+          "description": "HTTP status code returned by the vendor homepage.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "home_http_status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/home_html_kb",
+          "name": "home_html_kb",
+          "description": "Raw vendor homepage HTML payload size in kilobytes.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "home_html_kb"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/json_ld_count",
+          "name": "json_ld_count",
+          "description": "Number of Schema.org JSON-LD script blocks on the vendor homepage.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "json_ld_count"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/oai_searchbot_status",
+          "name": "oai_searchbot_status",
+          "description": "Live HTTP status code returned to OAI-SearchBot.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "oai_searchbot_status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/perplexitybot_status",
+          "name": "perplexitybot_status",
+          "description": "Live HTTP status code returned to PerplexityBot.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "perplexitybot_status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/claudebot_status",
+          "name": "claudebot_status",
+          "description": "Live HTTP status code returned to ClaudeBot.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "claudebot_status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/llms_txt_status",
+          "name": "llms_txt_status",
+          "description": "Live HTTP status code returned for /llms.txt on the vendor domain.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "llms_txt_status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chrome_ai_sidebars_2026/notes",
+          "name": "notes",
+          "description": "Structured audit notes covering permissions, pricing, and store coverage.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chrome_ai_sidebars_2026_csv"
+            },
+            "extract": {
+              "column": "notes"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "census_179_2026",
+      "name": "census_179_2026",
+      "description": "Decompiled Chrome Web Store CRX3 Manifest V3 permissions, native sidePanel adoption, SERP overlay injection, and uninstall PII signals across 179 AI sidebar extensions.",
+      "key": {
+        "@id": "census_179_2026/cws_id"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/rank",
+          "name": "rank",
+          "description": "Census rank ordered by Chrome Web Store user count (1-179).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "rank"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/cws_id",
+          "name": "cws_id",
+          "description": "Official 32-character Chrome Web Store extension identifier.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "cws_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/name",
+          "name": "name",
+          "description": "Chrome Web Store listing title from unpacked manifest metadata.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/version",
+          "name": "version",
+          "description": "Audited extension version extracted from signed CRX3 manifest.json.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "version"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/users",
+          "name": "users",
+          "description": "Public Chrome Web Store user count at audit snapshot time.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "users"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/size_raw",
+          "name": "size_raw",
+          "description": "Signed CRX3 archive size string as served by Chrome update endpoint.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "size_raw"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/uncompressed_total_mb",
+          "name": "uncompressed_total_mb",
+          "description": "Uncompressed unpacked CRX3 archive payload size in megabytes.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "uncompressed_total_mb"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/uses_native_sidepanel",
+          "name": "uses_native_sidepanel",
+          "description": "Whether manifest.json declares Chrome native MV3 sidePanel permission.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "uses_native_sidepanel"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/required_permissions_count",
+          "name": "required_permissions_count",
+          "description": "Count of required Manifest V3 permissions declared in manifest.json.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "required_permissions_count"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/optional_permissions_count",
+          "name": "optional_permissions_count",
+          "description": "Count of optional Manifest V3 permissions declared in manifest.json.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "optional_permissions_count"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/permissions",
+          "name": "permissions",
+          "description": "Pipe-delimited required MV3 permission names from manifest.json.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "permissions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/optional_permissions",
+          "name": "optional_permissions",
+          "description": "Pipe-delimited optional MV3 permission names from manifest.json.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "optional_permissions"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/requests_tabs",
+          "name": "requests_tabs",
+          "description": "Whether extension requests tabs in required or optional permissions.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "requests_tabs"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/requests_cookies",
+          "name": "requests_cookies",
+          "description": "Whether extension requests cookies in required or optional permissions.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "requests_cookies"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/requests_web_request",
+          "name": "requests_web_request",
+          "description": "Whether extension requests webRequest in required or optional permissions.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "requests_web_request"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/requests_debugger",
+          "name": "requests_debugger",
+          "description": "Whether extension requests debugger in required or optional permissions.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "requests_debugger"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/requests_clipboard_read",
+          "name": "requests_clipboard_read",
+          "description": "Whether extension requests clipboardRead in required or optional permissions.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "requests_clipboard_read"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/injects_serp_overlays",
+          "name": "injects_serp_overlays",
+          "description": "Whether unpacked bundle injects overlays on search engine results pages.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "injects_serp_overlays"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/has_sentiment_pre_gate_split",
+          "name": "has_sentiment_pre_gate_split",
+          "description": "Whether unpacked bundle pre-gates review flows by user sentiment.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "has_sentiment_pre_gate_split"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "census_179_2026/leaks_email_pii_in_uninstall_url",
+          "name": "leaks_email_pii_in_uninstall_url",
+          "description": "Whether setUninstallURL appends user email PII in query parameters.",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "census_179_2026_csv"
+            },
+            "extract": {
+              "column": "leaks_email_pii_in_uninstall_url"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
