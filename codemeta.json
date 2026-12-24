@@ -1,0 +1,31 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Chrome AI Sidebars 2026: 179-Extension MV3 Permission & Package Size Benchmark",
+  "description": "Open Manifest V3 permission, CRX3 package size, and extension behavior benchmark covering 179 Chrome AI sidebar extensions, paired with the MIT-licensed audit_mv3_permissions.mjs CLI tool.",
+  "version": "2026.12.22",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "url": "https://blueblox.global/benchmarks/chrome-ai-sidebars-2026",
+  "codeRepository": "https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": [
+    "JavaScript"
+  ],
+  "runtimePlatform": "Node.js",
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Raiden-Kai Michael",
+      "familyName": "Smith",
+      "email": "support@blueblox.global"
+    }
+  ],
+  "keywords": [
+    "chrome-extension",
+    "manifest-v3",
+    "ai-sidebar",
+    "browser-privacy",
+    "benchmark-dataset"
+  ]
+}
