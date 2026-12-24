@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "auditDate": "2026-12-22",
+  "auditDate": "2026-12-23",
   "license": "CC-BY-4.0",
   "totalCompetitorExtensionsAudited": 179,
   "crxSignalPrevalenceAcross179": {
@@ -77,7 +77,7 @@
       "otherRoutes": 247803
     },
     "notableAiCrawlerSelfSabotagingBlockers": [
-      "sider.ai (blocks GPTBot, ClaudeBot, Google-Extended + Cloudflare 403)",
+      "sider.ai (HTTP 200 across OAI-SearchBot/PerplexityBot/ClaudeBot as of 2026-12-23; 4/13 flagship CWS vendors blocking >=1 AI bot are Merlin AI, Perplexity, Eightify, and AITOPIA)",
       "scispace.com & typeset.io (blocks GPTBot, ClaudeBot)",
       "chathub.gg (blocks GPTBot; allows ClaudeBot/PerplexityBot/Google-Extended)",
       "questionai.com (blocks GPTBot)",
@@ -106,7 +106,7 @@
       "users": 5000000,
       "sizeRaw": "28.46MiB",
       "uncompressedTotalMb": 91.02,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "cookies",
@@ -125,9 +125,9 @@
         "tabCapture",
         "tabGroups"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 2,
@@ -137,7 +137,7 @@
       "users": 3000000,
       "sizeRaw": "15.84MiB",
       "uncompressedTotalMb": 51.24,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -150,9 +150,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 3,
@@ -162,7 +162,7 @@
       "users": 3000000,
       "sizeRaw": "31.19MiB",
       "uncompressedTotalMb": 66.79,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "scripting",
@@ -174,9 +174,9 @@
         "tabGroups",
         "activeTab"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 4,
@@ -186,14 +186,14 @@
       "users": 2000000,
       "sizeRaw": "1.34MiB",
       "uncompressedTotalMb": 4.45,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 5,
@@ -203,7 +203,7 @@
       "users": 900000,
       "sizeRaw": "16.44MiB",
       "uncompressedTotalMb": 42.99,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "scripting",
@@ -213,9 +213,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 6,
@@ -225,7 +225,7 @@
       "users": 900000,
       "sizeRaw": "4.22MiB",
       "uncompressedTotalMb": 16.62,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -239,9 +239,9 @@
       "optionalPermissions": [
         "identity"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": true
     },
     {
       "rank": 7,
@@ -251,7 +251,7 @@
       "users": 700000,
       "sizeRaw": "30.93MiB",
       "uncompressedTotalMb": 61.12,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "tabs",
         "scripting",
@@ -262,9 +262,9 @@
         "declarativeNetRequestWithHostAccess"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 8,
@@ -274,14 +274,14 @@
       "users": 500000,
       "sizeRaw": "344KiB",
       "uncompressedTotalMb": 1.23,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 9,
@@ -291,16 +291,16 @@
       "users": 500000,
       "sizeRaw": "647KiB",
       "uncompressedTotalMb": 2.06,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "scripting",
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 10,
@@ -310,7 +310,7 @@
       "users": 500000,
       "sizeRaw": "1.69MiB",
       "uncompressedTotalMb": 5.24,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "activeTab",
         "contextMenus",
@@ -318,9 +318,9 @@
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 11,
@@ -330,7 +330,7 @@
       "users": 400000,
       "sizeRaw": "15.18MiB",
       "uncompressedTotalMb": 40.13,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "scripting",
@@ -338,9 +338,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 12,
@@ -350,16 +350,16 @@
       "users": 400000,
       "sizeRaw": "1.28MiB",
       "uncompressedTotalMb": 3.25,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "webRequest",
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 13,
@@ -369,7 +369,7 @@
       "users": 300000,
       "sizeRaw": "6.93MiB",
       "uncompressedTotalMb": 16.12,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -383,9 +383,9 @@
         "notifications"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 14,
@@ -395,7 +395,7 @@
       "users": 300000,
       "sizeRaw": "4.02MiB",
       "uncompressedTotalMb": 8.28,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "tabs",
         "clipboardWrite",
@@ -406,9 +406,9 @@
         "cookies"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 15,
@@ -418,7 +418,7 @@
       "users": 300000,
       "sizeRaw": "6.18MiB",
       "uncompressedTotalMb": 19.55,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "alarms",
         "background",
@@ -439,9 +439,9 @@
         "history",
         "bookmarks"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 16,
@@ -451,7 +451,7 @@
       "users": 200000,
       "sizeRaw": "7.5MiB",
       "uncompressedTotalMb": 19.6,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -460,9 +460,9 @@
       "optionalPermissions": [
         "tabs"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 17,
@@ -472,14 +472,14 @@
       "users": 200000,
       "sizeRaw": "680KiB",
       "uncompressedTotalMb": 1.33,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 18,
@@ -489,7 +489,7 @@
       "users": 200000,
       "sizeRaw": "15.3MiB",
       "uncompressedTotalMb": 40.54,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "unlimitedStorage",
         "storage",
@@ -497,9 +497,9 @@
         "tabs"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 19,
@@ -509,7 +509,7 @@
       "users": 200000,
       "sizeRaw": "18.0MiB",
       "uncompressedTotalMb": 60.87,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "sidePanel",
@@ -531,9 +531,9 @@
       "optionalPermissions": [
         "history"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 20,
@@ -543,7 +543,7 @@
       "users": 200000,
       "sizeRaw": "5.42MiB",
       "uncompressedTotalMb": 17.15,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -551,9 +551,9 @@
         "declarativeNetRequestWithHostAccess"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 21,
@@ -563,7 +563,7 @@
       "users": 200000,
       "sizeRaw": "6.78MiB",
       "uncompressedTotalMb": 14.36,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -577,9 +577,9 @@
         "nativeMessaging"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 22,
@@ -589,7 +589,7 @@
       "users": 100000,
       "sizeRaw": "17.99MiB",
       "uncompressedTotalMb": 58.57,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "background",
         "activeTab",
@@ -602,9 +602,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 23,
@@ -614,7 +614,7 @@
       "users": 100000,
       "sizeRaw": "13.82MiB",
       "uncompressedTotalMb": 37.76,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "scripting",
@@ -628,9 +628,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 24,
@@ -640,7 +640,7 @@
       "users": 100000,
       "sizeRaw": "1.46MiB",
       "uncompressedTotalMb": 4.74,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "tabs",
@@ -651,9 +651,9 @@
         "webRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 25,
@@ -663,7 +663,7 @@
       "users": 100000,
       "sizeRaw": "15.06MiB",
       "uncompressedTotalMb": 52.59,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "offscreen",
@@ -676,9 +676,9 @@
       "optionalPermissions": [
         "clipboardRead"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 26,
@@ -688,7 +688,7 @@
       "users": 100000,
       "sizeRaw": "10.71MiB",
       "uncompressedTotalMb": 26.7,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "identity",
         "storage",
@@ -703,9 +703,9 @@
         "offscreen"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 27,
@@ -715,7 +715,7 @@
       "users": 100000,
       "sizeRaw": "14.1MiB",
       "uncompressedTotalMb": 37.69,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -735,9 +735,9 @@
         "https://glarityapi.com/*"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 28,
@@ -747,7 +747,7 @@
       "users": 100000,
       "sizeRaw": "17.54MiB",
       "uncompressedTotalMb": 40.99,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -758,9 +758,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 29,
@@ -770,16 +770,16 @@
       "users": 100000,
       "sizeRaw": "675KiB",
       "uncompressedTotalMb": 1.56,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "tabs",
         "webRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 30,
@@ -789,7 +789,7 @@
       "users": 80000,
       "sizeRaw": "280KiB",
       "uncompressedTotalMb": 1.23,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "activeTab",
         "scripting",
@@ -798,9 +798,9 @@
         "cookies"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 31,
@@ -810,7 +810,7 @@
       "users": 70000,
       "sizeRaw": "1.96MiB",
       "uncompressedTotalMb": 4.65,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -819,9 +819,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 32,
@@ -831,7 +831,7 @@
       "users": 60000,
       "sizeRaw": "18.0MiB",
       "uncompressedTotalMb": 29.72,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "idle",
@@ -854,9 +854,9 @@
         "cookies"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 33,
@@ -866,15 +866,15 @@
       "users": 60000,
       "sizeRaw": "46.82MiB",
       "uncompressedTotalMb": 55.89,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "identity",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 34,
@@ -884,7 +884,7 @@
       "users": 60000,
       "sizeRaw": "5.97MiB",
       "uncompressedTotalMb": 19.01,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -899,9 +899,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 35,
@@ -911,7 +911,7 @@
       "users": 60000,
       "sizeRaw": "1.07MiB",
       "uncompressedTotalMb": 3.8,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "debugger",
         "tabs",
@@ -930,9 +930,9 @@
         "downloads",
         "downloads.open"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 36,
@@ -942,7 +942,7 @@
       "users": 50000,
       "sizeRaw": "9.0MiB",
       "uncompressedTotalMb": 13.61,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -954,9 +954,9 @@
         "offscreen"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 37,
@@ -966,7 +966,7 @@
       "users": 50000,
       "sizeRaw": "27.85MiB",
       "uncompressedTotalMb": 51.49,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "activeTab",
         "desktopCapture",
@@ -976,9 +976,9 @@
         "offscreen"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 38,
@@ -988,7 +988,7 @@
       "users": 40000,
       "sizeRaw": "18.78MiB",
       "uncompressedTotalMb": 56.88,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "alarms",
@@ -1000,9 +1000,9 @@
         "offscreen"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 39,
@@ -1012,7 +1012,7 @@
       "users": 40000,
       "sizeRaw": "7.17MiB",
       "uncompressedTotalMb": 14.08,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -1021,9 +1021,9 @@
         "offscreen"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 40,
@@ -1033,16 +1033,16 @@
       "users": 40000,
       "sizeRaw": "244KiB",
       "uncompressedTotalMb": 0.98,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "activeTab",
         "scripting",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 41,
@@ -1052,16 +1052,16 @@
       "users": 40000,
       "sizeRaw": "12.94MiB",
       "uncompressedTotalMb": 30.47,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "tabs",
         "clipboardWrite"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 42,
@@ -1071,15 +1071,15 @@
       "users": 30000,
       "sizeRaw": "424KiB",
       "uncompressedTotalMb": 0.8,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 43,
@@ -1089,15 +1089,15 @@
       "users": 30000,
       "sizeRaw": "30.9KiB",
       "uncompressedTotalMb": 0.09,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 44,
@@ -1107,7 +1107,7 @@
       "users": 30000,
       "sizeRaw": "2.72MiB",
       "uncompressedTotalMb": 9.05,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "cookies",
@@ -1115,9 +1115,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 45,
@@ -1127,7 +1127,7 @@
       "users": 30000,
       "sizeRaw": "31.34MiB",
       "uncompressedTotalMb": 69.76,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "scripting",
@@ -1140,9 +1140,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 46,
@@ -1152,7 +1152,7 @@
       "users": 30000,
       "sizeRaw": "2.41MiB",
       "uncompressedTotalMb": 3.58,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "contextMenus",
@@ -1161,9 +1161,9 @@
         "tabs"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 47,
@@ -1173,16 +1173,16 @@
       "users": 30000,
       "sizeRaw": "3.04MiB",
       "uncompressedTotalMb": 5.97,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage"
       ],
       "optionalPermissions": [
         "activeTab"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 48,
@@ -1192,7 +1192,7 @@
       "users": 20000,
       "sizeRaw": "3.17MiB",
       "uncompressedTotalMb": 5.97,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -1201,9 +1201,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 49,
@@ -1213,7 +1213,7 @@
       "users": 20000,
       "sizeRaw": "1.78MiB",
       "uncompressedTotalMb": 5.39,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "alarms",
@@ -1225,9 +1225,9 @@
         "desktopCapture"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 50,
@@ -1237,16 +1237,16 @@
       "users": 20000,
       "sizeRaw": "608KiB",
       "uncompressedTotalMb": 2.3,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "background",
         "storage",
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 51,
@@ -1256,16 +1256,16 @@
       "users": 20000,
       "sizeRaw": "51.17KiB",
       "uncompressedTotalMb": 0.05,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "declarativeNetRequest",
         "sidePanel",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 52,
@@ -1275,7 +1275,7 @@
       "users": 20000,
       "sizeRaw": "1.01MiB",
       "uncompressedTotalMb": 3.61,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "activeTab",
@@ -1286,9 +1286,9 @@
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 53,
@@ -1298,7 +1298,7 @@
       "users": 20000,
       "sizeRaw": "123KiB",
       "uncompressedTotalMb": 0.21,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel"
@@ -1306,9 +1306,9 @@
       "optionalPermissions": [
         "scripting"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 54,
@@ -1318,7 +1318,7 @@
       "users": 20000,
       "sizeRaw": "373KiB",
       "uncompressedTotalMb": 1.13,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "activeTab",
@@ -1327,9 +1327,9 @@
         "notifications"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 55,
@@ -1339,7 +1339,7 @@
       "users": 20000,
       "sizeRaw": "1.89MiB",
       "uncompressedTotalMb": 5.39,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "cookies",
         "storage",
@@ -1353,9 +1353,9 @@
       "optionalPermissions": [
         "background"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 56,
@@ -1365,7 +1365,7 @@
       "users": 20000,
       "sizeRaw": "5.79MiB",
       "uncompressedTotalMb": 10.52,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "activeTab",
         "storage",
@@ -1374,9 +1374,9 @@
         "tabs"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 57,
@@ -1386,16 +1386,16 @@
       "users": 20000,
       "sizeRaw": "823KiB",
       "uncompressedTotalMb": 1.65,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "webRequest",
         "alarms"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 58,
@@ -1405,7 +1405,7 @@
       "users": 20000,
       "sizeRaw": "10.36MiB",
       "uncompressedTotalMb": 36.45,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "tabs",
         "activeTab",
@@ -1418,9 +1418,9 @@
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 59,
@@ -1430,7 +1430,7 @@
       "users": 20000,
       "sizeRaw": "422KiB",
       "uncompressedTotalMb": 1.77,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "tabs",
         "tabGroups",
@@ -1438,9 +1438,9 @@
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 60,
@@ -1450,14 +1450,14 @@
       "users": 20000,
       "sizeRaw": "15.48KiB",
       "uncompressedTotalMb": 0.02,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 61,
@@ -1467,7 +1467,7 @@
       "users": 10000,
       "sizeRaw": "3.25MiB",
       "uncompressedTotalMb": 5.32,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "contextMenus",
@@ -1477,9 +1477,9 @@
         "offscreen"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 62,
@@ -1489,7 +1489,7 @@
       "users": 10000,
       "sizeRaw": "1000KiB",
       "uncompressedTotalMb": 1,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "declarativeNetRequest",
@@ -1497,9 +1497,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 63,
@@ -1509,14 +1509,14 @@
       "users": 10000,
       "sizeRaw": "17.31MiB",
       "uncompressedTotalMb": 40.39,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 64,
@@ -1526,7 +1526,7 @@
       "users": 10000,
       "sizeRaw": "1.71MiB",
       "uncompressedTotalMb": 5.95,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "tabs",
         "scripting",
@@ -1545,9 +1545,9 @@
         "readingList",
         "tabGroups"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 65,
@@ -1557,7 +1557,7 @@
       "users": 10000,
       "sizeRaw": "5.04MiB",
       "uncompressedTotalMb": 15.21,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "scripting",
@@ -1581,9 +1581,9 @@
         "downloads",
         "history"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 66,
@@ -1593,7 +1593,7 @@
       "users": 10000,
       "sizeRaw": "2.63MiB",
       "uncompressedTotalMb": 5.61,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -1608,9 +1608,9 @@
         "tabGroups"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 67,
@@ -1620,7 +1620,7 @@
       "users": 10000,
       "sizeRaw": "19.89MiB",
       "uncompressedTotalMb": 26.88,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "contextMenus",
@@ -1629,9 +1629,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 68,
@@ -1641,7 +1641,7 @@
       "users": 10000,
       "sizeRaw": "4.06MiB",
       "uncompressedTotalMb": 13.36,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -1654,9 +1654,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 69,
@@ -1666,7 +1666,7 @@
       "users": 10000,
       "sizeRaw": "274KiB",
       "uncompressedTotalMb": 0.56,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "declarativeNetRequest",
@@ -1674,9 +1674,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 70,
@@ -1686,7 +1686,7 @@
       "users": 10000,
       "sizeRaw": "729KiB",
       "uncompressedTotalMb": 2.23,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "contextMenus",
@@ -1695,9 +1695,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 71,
@@ -1707,7 +1707,7 @@
       "users": 10000,
       "sizeRaw": "293KiB",
       "uncompressedTotalMb": 0.93,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "declarativeNetRequest",
@@ -1717,9 +1717,9 @@
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 72,
@@ -1729,7 +1729,7 @@
       "users": 10000,
       "sizeRaw": "2.77MiB",
       "uncompressedTotalMb": 3.97,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "identity",
@@ -1737,9 +1737,9 @@
         "webRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 73,
@@ -1749,16 +1749,16 @@
       "users": 10000,
       "sizeRaw": "6.45MiB",
       "uncompressedTotalMb": 15.95,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "identity",
         "activeTab"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 74,
@@ -1768,7 +1768,7 @@
       "users": 10000,
       "sizeRaw": "551KiB",
       "uncompressedTotalMb": 1.81,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "tabs",
         "tabGroups",
@@ -1781,9 +1781,9 @@
         "bookmarks",
         "readingList"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 75,
@@ -1793,14 +1793,14 @@
       "users": 10000,
       "sizeRaw": "323KiB",
       "uncompressedTotalMb": 0.9,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 76,
@@ -1810,14 +1810,14 @@
       "users": 10000,
       "sizeRaw": "35.04KiB",
       "uncompressedTotalMb": 0.08,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 77,
@@ -1827,7 +1827,7 @@
       "users": 10000,
       "sizeRaw": "4.99MiB",
       "uncompressedTotalMb": 6.29,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "storage",
@@ -1839,9 +1839,9 @@
       "optionalPermissions": [
         "tabs"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 78,
@@ -1851,16 +1851,16 @@
       "users": 10000,
       "sizeRaw": "207KiB",
       "uncompressedTotalMb": 0.21,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "declarativeNetRequest",
         "notifications"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 79,
@@ -1870,7 +1870,7 @@
       "users": 9000,
       "sizeRaw": "5.33MiB",
       "uncompressedTotalMb": 13.43,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "tabs",
         "activeTab",
@@ -1881,9 +1881,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 80,
@@ -1893,7 +1893,7 @@
       "users": 9000,
       "sizeRaw": "1.14MiB",
       "uncompressedTotalMb": 2.63,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "tabs"
@@ -1901,9 +1901,9 @@
       "optionalPermissions": [
         "cookies"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 81,
@@ -1913,7 +1913,7 @@
       "users": 9000,
       "sizeRaw": "462KiB",
       "uncompressedTotalMb": 1.66,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -1921,9 +1921,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 82,
@@ -1933,7 +1933,7 @@
       "users": 8000,
       "sizeRaw": "1.84MiB",
       "uncompressedTotalMb": 4.98,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "declarativeNetRequest",
         "declarativeNetRequestFeedback",
@@ -1942,9 +1942,9 @@
         "webNavigation"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 83,
@@ -1954,7 +1954,7 @@
       "users": 8000,
       "sizeRaw": "629KiB",
       "uncompressedTotalMb": 1.09,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "scripting",
@@ -1963,9 +1963,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 84,
@@ -1975,7 +1975,7 @@
       "users": 8000,
       "sizeRaw": "1.93MiB",
       "uncompressedTotalMb": 5.18,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -1984,9 +1984,9 @@
         "clipboardWrite"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 85,
@@ -1996,7 +1996,7 @@
       "users": 8000,
       "sizeRaw": "1.69MiB",
       "uncompressedTotalMb": 4.1,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -2006,9 +2006,9 @@
         "commands"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 86,
@@ -2018,7 +2018,7 @@
       "users": 8000,
       "sizeRaw": "479KiB",
       "uncompressedTotalMb": 0.76,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "identity",
         "sidePanel",
@@ -2028,9 +2028,9 @@
         "declarativeNetRequestWithHostAccess"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 87,
@@ -2040,7 +2040,7 @@
       "users": 8000,
       "sizeRaw": "1.68MiB",
       "uncompressedTotalMb": 4.14,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "tabs",
         "webNavigation",
@@ -2051,9 +2051,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 88,
@@ -2063,7 +2063,7 @@
       "users": 7000,
       "sizeRaw": "7.87MiB",
       "uncompressedTotalMb": 26.9,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "tabs",
         "storage",
@@ -2080,9 +2080,9 @@
         "webNavigation",
         "bookmarks"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 89,
@@ -2092,15 +2092,15 @@
       "users": 7000,
       "sizeRaw": "1.59MiB",
       "uncompressedTotalMb": 5.58,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 90,
@@ -2110,7 +2110,7 @@
       "users": 6000,
       "sizeRaw": "283KiB",
       "uncompressedTotalMb": 0.32,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "storage",
@@ -2120,9 +2120,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 91,
@@ -2132,16 +2132,16 @@
       "users": 6000,
       "sizeRaw": "58.0KiB",
       "uncompressedTotalMb": 0.2,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "cookies",
         "tabs"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 92,
@@ -2151,7 +2151,7 @@
       "users": 5000,
       "sizeRaw": "1.29MiB",
       "uncompressedTotalMb": 3.22,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -2160,9 +2160,9 @@
         "declarativeNetRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 93,
@@ -2172,7 +2172,7 @@
       "users": 4000,
       "sizeRaw": "854KiB",
       "uncompressedTotalMb": 2.9,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -2183,9 +2183,9 @@
         "cookies"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 94,
@@ -2195,7 +2195,7 @@
       "users": 4000,
       "sizeRaw": "4.82MiB",
       "uncompressedTotalMb": 8.52,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "tabs",
@@ -2209,9 +2209,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 95,
@@ -2221,7 +2221,7 @@
       "users": 4000,
       "sizeRaw": "803KiB",
       "uncompressedTotalMb": 2.26,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "contextMenus",
         "storage",
@@ -2231,9 +2231,9 @@
         "cookies"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 96,
@@ -2243,7 +2243,7 @@
       "users": 3000,
       "sizeRaw": "414KiB",
       "uncompressedTotalMb": 1.62,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "contextMenus",
@@ -2253,9 +2253,9 @@
         "declarativeNetRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 97,
@@ -2265,7 +2265,7 @@
       "users": 3000,
       "sizeRaw": "37.0KiB",
       "uncompressedTotalMb": 0.07,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "declarativeNetRequest",
@@ -2273,9 +2273,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 98,
@@ -2285,16 +2285,16 @@
       "users": 3000,
       "sizeRaw": "16.47KiB",
       "uncompressedTotalMb": 0.03,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "scripting",
         "activeTab"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 99,
@@ -2304,7 +2304,7 @@
       "users": 3000,
       "sizeRaw": "2.82MiB",
       "uncompressedTotalMb": 10.98,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -2320,9 +2320,9 @@
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 100,
@@ -2332,15 +2332,15 @@
       "users": 3000,
       "sizeRaw": "120KiB",
       "uncompressedTotalMb": 0.16,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 101,
@@ -2350,7 +2350,7 @@
       "users": 3000,
       "sizeRaw": "8.61MiB",
       "uncompressedTotalMb": 21.48,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "unlimitedStorage",
         "storage",
@@ -2367,9 +2367,9 @@
         "tabGroups",
         "bookmarks"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 102,
@@ -2379,7 +2379,7 @@
       "users": 3000,
       "sizeRaw": "657KiB",
       "uncompressedTotalMb": 1.86,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -2390,9 +2390,9 @@
         "activeTab"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 103,
@@ -2402,7 +2402,7 @@
       "users": 2000,
       "sizeRaw": "3.66MiB",
       "uncompressedTotalMb": 8.72,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "activeTab",
@@ -2416,9 +2416,9 @@
         "unlimitedStorage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 104,
@@ -2428,7 +2428,7 @@
       "users": 2000,
       "sizeRaw": "4.51MiB",
       "uncompressedTotalMb": 5.85,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "system.display",
         "scripting",
@@ -2442,9 +2442,9 @@
         "declarativeNetRequestFeedback"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 105,
@@ -2454,16 +2454,16 @@
       "users": 2000,
       "sizeRaw": "5.3MiB",
       "uncompressedTotalMb": 22.9,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 106,
@@ -2473,15 +2473,15 @@
       "users": 2000,
       "sizeRaw": "389KiB",
       "uncompressedTotalMb": 1.66,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 107,
@@ -2491,7 +2491,7 @@
       "users": 2000,
       "sizeRaw": "28.45MiB",
       "uncompressedTotalMb": 54.07,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "offscreen",
         "search",
@@ -2506,9 +2506,9 @@
       "optionalPermissions": [
         "bookmarks"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 108,
@@ -2518,7 +2518,7 @@
       "users": 2000,
       "sizeRaw": "52.74KiB",
       "uncompressedTotalMb": 0.12,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "scripting",
@@ -2527,9 +2527,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 109,
@@ -2539,7 +2539,7 @@
       "users": 2000,
       "sizeRaw": "8.92MiB",
       "uncompressedTotalMb": 27.1,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "alarms",
@@ -2554,9 +2554,9 @@
       "optionalPermissions": [
         "notifications"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 110,
@@ -2566,7 +2566,7 @@
       "users": 2000,
       "sizeRaw": "3.38MiB",
       "uncompressedTotalMb": 14.58,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -2575,9 +2575,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 111,
@@ -2587,7 +2587,7 @@
       "users": 2000,
       "sizeRaw": "993KiB",
       "uncompressedTotalMb": 2.02,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "contextMenus",
@@ -2597,9 +2597,9 @@
         "unlimitedStorage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 112,
@@ -2609,7 +2609,7 @@
       "users": 2000,
       "sizeRaw": "93.23KiB",
       "uncompressedTotalMb": 0.23,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "declarativeNetRequestWithHostAccess",
@@ -2618,9 +2618,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 113,
@@ -2630,15 +2630,15 @@
       "users": 2000,
       "sizeRaw": "6.69MiB",
       "uncompressedTotalMb": 10.47,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 114,
@@ -2648,7 +2648,7 @@
       "users": 2000,
       "sizeRaw": "3.32MiB",
       "uncompressedTotalMb": 4.15,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "tabs",
@@ -2658,9 +2658,9 @@
         "management"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 115,
@@ -2670,7 +2670,7 @@
       "users": 2000,
       "sizeRaw": "9.52MiB",
       "uncompressedTotalMb": 35.91,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "contextMenus",
@@ -2686,9 +2686,9 @@
         "history",
         "identity"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 116,
@@ -2698,14 +2698,14 @@
       "users": 2000,
       "sizeRaw": "158KiB",
       "uncompressedTotalMb": 0.39,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 117,
@@ -2715,15 +2715,15 @@
       "users": 1000,
       "sizeRaw": "63.41KiB",
       "uncompressedTotalMb": 0.09,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 118,
@@ -2733,14 +2733,14 @@
       "users": 1000,
       "sizeRaw": "1.25MiB",
       "uncompressedTotalMb": 1.26,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 119,
@@ -2750,15 +2750,15 @@
       "users": 1000,
       "sizeRaw": "877KiB",
       "uncompressedTotalMb": 2.76,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "clipboardWrite",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 120,
@@ -2768,15 +2768,15 @@
       "users": 1000,
       "sizeRaw": "12.89MiB",
       "uncompressedTotalMb": 13.92,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 121,
@@ -2786,7 +2786,7 @@
       "users": 1000,
       "sizeRaw": "4.34MiB",
       "uncompressedTotalMb": 4.81,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -2794,9 +2794,9 @@
         "declarativeNetRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 122,
@@ -2806,7 +2806,7 @@
       "users": 1000,
       "sizeRaw": "6.7MiB",
       "uncompressedTotalMb": 13.34,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "contextMenus",
@@ -2817,9 +2817,9 @@
         "unlimitedStorage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 123,
@@ -2829,7 +2829,7 @@
       "users": 1000,
       "sizeRaw": "3.48MiB",
       "uncompressedTotalMb": 9.53,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -2839,9 +2839,9 @@
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 124,
@@ -2851,7 +2851,7 @@
       "users": 1000,
       "sizeRaw": "21.82MiB",
       "uncompressedTotalMb": 75.07,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -2863,9 +2863,9 @@
         "commands"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 125,
@@ -2875,7 +2875,7 @@
       "users": 1000,
       "sizeRaw": "446KiB",
       "uncompressedTotalMb": 0.9,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "scripting",
         "storage",
@@ -2884,9 +2884,9 @@
         "clipboardWrite"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 126,
@@ -2896,16 +2896,16 @@
       "users": 1000,
       "sizeRaw": "3.58MiB",
       "uncompressedTotalMb": 10.45,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "scripting",
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 127,
@@ -2915,7 +2915,7 @@
       "users": 1000,
       "sizeRaw": "11.72MiB",
       "uncompressedTotalMb": 12.41,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "scripting",
@@ -2923,9 +2923,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 128,
@@ -2935,7 +2935,7 @@
       "users": 1000,
       "sizeRaw": "2.11MiB",
       "uncompressedTotalMb": 2.68,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -2946,9 +2946,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 129,
@@ -2958,16 +2958,16 @@
       "users": 1000,
       "sizeRaw": "718KiB",
       "uncompressedTotalMb": 0.84,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 130,
@@ -2977,7 +2977,7 @@
       "users": 900,
       "sizeRaw": "992KiB",
       "uncompressedTotalMb": 3.04,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "scripting",
@@ -2988,9 +2988,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 131,
@@ -3000,7 +3000,7 @@
       "users": 858,
       "sizeRaw": "30.56KiB",
       "uncompressedTotalMb": 0.04,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -3008,9 +3008,9 @@
         "declarativeNetRequestWithHostAccess"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 132,
@@ -3020,16 +3020,16 @@
       "users": 730,
       "sizeRaw": "65.47KiB",
       "uncompressedTotalMb": 0.13,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
         "declarativeNetRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 133,
@@ -3039,7 +3039,7 @@
       "users": 702,
       "sizeRaw": "190KiB",
       "uncompressedTotalMb": 0.58,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "scripting",
         "storage",
@@ -3048,9 +3048,9 @@
       "optionalPermissions": [
         "webRequest"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 134,
@@ -3060,14 +3060,14 @@
       "users": 695,
       "sizeRaw": "21.51MiB",
       "uncompressedTotalMb": 44.97,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 135,
@@ -3077,7 +3077,7 @@
       "users": 695,
       "sizeRaw": "295KiB",
       "uncompressedTotalMb": 0.6,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "contextMenus",
@@ -3086,9 +3086,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 136,
@@ -3098,7 +3098,7 @@
       "users": 673,
       "sizeRaw": "1.21MiB",
       "uncompressedTotalMb": 2.25,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -3107,9 +3107,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 137,
@@ -3119,7 +3119,7 @@
       "users": 671,
       "sizeRaw": "4.9MiB",
       "uncompressedTotalMb": 10.97,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "scripting",
@@ -3128,9 +3128,9 @@
         "unlimitedStorage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": true,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 138,
@@ -3140,15 +3140,15 @@
       "users": 646,
       "sizeRaw": "930KiB",
       "uncompressedTotalMb": 2.2,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 139,
@@ -3158,7 +3158,7 @@
       "users": 625,
       "sizeRaw": "29.24KiB",
       "uncompressedTotalMb": 0.03,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "contextMenus",
         "declarativeNetRequest",
@@ -3168,9 +3168,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 140,
@@ -3180,16 +3180,16 @@
       "users": 545,
       "sizeRaw": "63.46KiB",
       "uncompressedTotalMb": 0.19,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "activeTab",
         "scripting",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 141,
@@ -3199,7 +3199,7 @@
       "users": 505,
       "sizeRaw": "3.46MiB",
       "uncompressedTotalMb": 10.03,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "identity",
         "sidePanel",
@@ -3217,9 +3217,9 @@
         "background",
         "downloads"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 142,
@@ -3229,16 +3229,16 @@
       "users": 475,
       "sizeRaw": "699KiB",
       "uncompressedTotalMb": 2.13,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "tabs",
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 143,
@@ -3248,7 +3248,7 @@
       "users": 463,
       "sizeRaw": "79.71MiB",
       "uncompressedTotalMb": 105.3,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "alarms",
         "bookmarks",
@@ -3271,9 +3271,9 @@
         "idle"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 144,
@@ -3283,7 +3283,7 @@
       "users": 462,
       "sizeRaw": "75.32KiB",
       "uncompressedTotalMb": 0.14,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "contextMenus",
         "storage",
@@ -3293,9 +3293,9 @@
         "activeTab"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 145,
@@ -3305,7 +3305,7 @@
       "users": 459,
       "sizeRaw": "2.88MiB",
       "uncompressedTotalMb": 12.04,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "activeTab",
@@ -3327,9 +3327,9 @@
         "declarativeNetRequestWithHostAccess"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 146,
@@ -3339,7 +3339,7 @@
       "users": 447,
       "sizeRaw": "1.34MiB",
       "uncompressedTotalMb": 5.31,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -3350,9 +3350,9 @@
         "contentSettings",
         "browsingData"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 147,
@@ -3362,7 +3362,7 @@
       "users": 331,
       "sizeRaw": "1.68MiB",
       "uncompressedTotalMb": 3.01,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "scripting",
@@ -3372,9 +3372,9 @@
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 148,
@@ -3384,7 +3384,7 @@
       "users": 324,
       "sizeRaw": "177KiB",
       "uncompressedTotalMb": 0.73,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "scripting",
@@ -3394,9 +3394,9 @@
         "declarativeNetRequestWithHostAccess"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 149,
@@ -3406,15 +3406,15 @@
       "users": 315,
       "sizeRaw": "222KiB",
       "uncompressedTotalMb": 0.69,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "scripting",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 150,
@@ -3424,7 +3424,7 @@
       "users": 304,
       "sizeRaw": "473KiB",
       "uncompressedTotalMb": 2,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "contextMenus",
@@ -3434,9 +3434,9 @@
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 151,
@@ -3446,7 +3446,7 @@
       "users": 299,
       "sizeRaw": "3.22MiB",
       "uncompressedTotalMb": 8.91,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "contextMenus",
         "sidePanel",
@@ -3459,9 +3459,9 @@
         "webNavigation"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 152,
@@ -3471,7 +3471,7 @@
       "users": 298,
       "sizeRaw": "34.8KiB",
       "uncompressedTotalMb": 0.09,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "contextMenus",
@@ -3481,9 +3481,9 @@
         "clipboardWrite"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 153,
@@ -3493,7 +3493,7 @@
       "users": 285,
       "sizeRaw": "126KiB",
       "uncompressedTotalMb": 0.28,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "scripting",
         "storage",
@@ -3504,9 +3504,9 @@
         "offscreen"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 154,
@@ -3516,7 +3516,7 @@
       "users": 260,
       "sizeRaw": "994KiB",
       "uncompressedTotalMb": 3.22,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "activeTab",
@@ -3524,9 +3524,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 155,
@@ -3536,7 +3536,7 @@
       "users": 257,
       "sizeRaw": "1.04MiB",
       "uncompressedTotalMb": 1.64,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "debugger",
         "declarativeNetRequest",
@@ -3563,9 +3563,9 @@
         "webNavigation",
         "webRequest"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 156,
@@ -3575,7 +3575,7 @@
       "users": 255,
       "sizeRaw": "4.25MiB",
       "uncompressedTotalMb": 15.28,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "tabs",
         "activeTab",
@@ -3594,9 +3594,9 @@
         "bookmarks",
         "search"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 157,
@@ -3606,7 +3606,7 @@
       "users": 249,
       "sizeRaw": "12.68MiB",
       "uncompressedTotalMb": 17.32,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "webRequest",
         "identity",
@@ -3615,9 +3615,9 @@
         "tabs"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 158,
@@ -3627,7 +3627,7 @@
       "users": 242,
       "sizeRaw": "641KiB",
       "uncompressedTotalMb": 0.88,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "debugger",
@@ -3638,9 +3638,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 159,
@@ -3650,7 +3650,7 @@
       "users": 228,
       "sizeRaw": "4.1MiB",
       "uncompressedTotalMb": 11.91,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "storage",
@@ -3666,9 +3666,9 @@
         "tabCapture"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": true,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 160,
@@ -3678,7 +3678,7 @@
       "users": 228,
       "sizeRaw": "1.15MiB",
       "uncompressedTotalMb": 3.54,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "tabs",
         "tabGroups",
@@ -3691,9 +3691,9 @@
         "bookmarks",
         "system.memory"
       ],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 161,
@@ -3703,7 +3703,7 @@
       "users": 203,
       "sizeRaw": "239KiB",
       "uncompressedTotalMb": 0.3,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -3711,9 +3711,9 @@
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 162,
@@ -3723,16 +3723,16 @@
       "users": 187,
       "sizeRaw": "83.59KiB",
       "uncompressedTotalMb": 0.09,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "declarativeNetRequest",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 163,
@@ -3742,15 +3742,15 @@
       "users": 184,
       "sizeRaw": "135KiB",
       "uncompressedTotalMb": 0.18,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "alarms",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 164,
@@ -3760,7 +3760,7 @@
       "users": 184,
       "sizeRaw": "260KiB",
       "uncompressedTotalMb": 0.71,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "tabs",
@@ -3771,9 +3771,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 165,
@@ -3783,7 +3783,7 @@
       "users": 154,
       "sizeRaw": "826KiB",
       "uncompressedTotalMb": 2.83,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -3792,9 +3792,9 @@
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 166,
@@ -3804,16 +3804,16 @@
       "users": 148,
       "sizeRaw": "166KiB",
       "uncompressedTotalMb": 0.45,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "sidePanel",
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 167,
@@ -3823,7 +3823,7 @@
       "users": 141,
       "sizeRaw": "2.54MiB",
       "uncompressedTotalMb": 10.32,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "tabs",
         "storage",
@@ -3831,9 +3831,9 @@
         "sidePanel"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 168,
@@ -3843,16 +3843,16 @@
       "users": 120,
       "sizeRaw": "35.98KiB",
       "uncompressedTotalMb": 0.12,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "activeTab",
         "storage",
         "contextMenus"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 169,
@@ -3862,7 +3862,7 @@
       "users": 106,
       "sizeRaw": "24.13MiB",
       "uncompressedTotalMb": 87.18,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "cookies",
@@ -3870,9 +3870,9 @@
         "tabs"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 170,
@@ -3882,7 +3882,7 @@
       "users": 104,
       "sizeRaw": "1.43MiB",
       "uncompressedTotalMb": 2.96,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "activeTab",
@@ -3893,9 +3893,9 @@
         "storage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 171,
@@ -3905,7 +3905,7 @@
       "users": 97,
       "sizeRaw": "60.43KiB",
       "uncompressedTotalMb": 0.1,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "declarativeNetRequest",
@@ -3915,9 +3915,9 @@
         "activeTab"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 172,
@@ -3927,7 +3927,7 @@
       "users": 73,
       "sizeRaw": "18.37MiB",
       "uncompressedTotalMb": 47.9,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "activeTab",
@@ -3938,9 +3938,9 @@
         "notifications"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 173,
@@ -3950,7 +3950,7 @@
       "users": 67,
       "sizeRaw": "101KiB",
       "uncompressedTotalMb": 0.38,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "sidePanel",
@@ -3959,9 +3959,9 @@
         "webRequest"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 174,
@@ -3971,7 +3971,7 @@
       "users": 64,
       "sizeRaw": "603KiB",
       "uncompressedTotalMb": 1.91,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "storage",
         "unlimitedStorage",
@@ -3983,9 +3983,9 @@
         "identity"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 175,
@@ -3995,7 +3995,7 @@
       "users": 50,
       "sizeRaw": "197KiB",
       "uncompressedTotalMb": 0.37,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -4004,9 +4004,9 @@
         "scripting"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 176,
@@ -4016,16 +4016,16 @@
       "users": 49,
       "sizeRaw": "69.33KiB",
       "uncompressedTotalMb": 0.16,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
         "unlimitedStorage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 177,
@@ -4035,7 +4035,7 @@
       "users": 44,
       "sizeRaw": "1.37MiB",
       "uncompressedTotalMb": 2.99,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "activeTab",
         "storage",
@@ -4048,9 +4048,9 @@
         "idle"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 178,
@@ -4060,15 +4060,15 @@
       "users": 29,
       "sizeRaw": "104KiB",
       "uncompressedTotalMb": 0.39,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": false,
       "permissions": [
         "storage",
         "unlimitedStorage"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     },
     {
       "rank": 179,
@@ -4078,7 +4078,7 @@
       "users": 10,
       "sizeRaw": "189KiB",
       "uncompressedTotalMb": 0.73,
-      "usesNativeSidePanel": null,
+      "usesNativeSidePanel": true,
       "permissions": [
         "sidePanel",
         "storage",
@@ -4088,9 +4088,31 @@
         "commands"
       ],
       "optionalPermissions": [],
-      "injectsSerpOverlays": null,
-      "hasSentimentPreGateSplit": null,
-      "leaksEmailPiiInUninstallUrl": null
+      "injectsSerpOverlays": false,
+      "hasSentimentPreGateSplit": false,
+      "leaksEmailPiiInUninstallUrl": false
     }
-  ]
+  ],
+  "permissionPrevalenceAcross179": {
+    "tabs": {
+      "req": 77,
+      "any": 83
+    },
+    "cookies": {
+      "req": 30,
+      "any": 33
+    },
+    "webRequest": {
+      "req": 15,
+      "any": 17
+    },
+    "debugger": {
+      "req": 11,
+      "any": 11
+    },
+    "clipboardRead": {
+      "req": 7,
+      "any": 8
+    }
+  }
 }
