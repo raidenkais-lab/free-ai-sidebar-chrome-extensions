@@ -1,0 +1,113 @@
+! name: MV3 & Browser Extension Audits
+! description: Rerank results to prioritize official browser extension stores, Manifest V3 specs, security databases, and open permission audits while downranking thin listicles and wrappers.
+! public: true
+! author: Raiden-Kai Michael Smith
+! avatar: #1D4ED8
+! homepage: https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions
+! issues: https://github.com/raidenkais-lab/free-ai-sidebar-chrome-extensions/issues
+! license: MIT
+
+! Open-source neutral Brave Search Goggle for evaluating browser extension manifests,
+! Manifest V3 (MV3) permissions, bundle sizes, enterprise policies, and security advisories.
+! No bare $discard rule is used so organic independent security posts remain discoverable.
+
+! ============================================================================
+! 1. Official Browser Extension Stores & First-Party Manifest Listings (Boost 4)
+! ============================================================================
+/detail/$boost=4,site=chromewebstore.google.com
+$boost=3,site=chromewebstore.google.com
+/addon/$boost=4,site=addons.mozilla.org
+$boost=3,site=addons.mozilla.org
+/addons/$boost=4,site=microsoftedge.microsoft.com
+/extensions/$boost=3,site=addons.opera.com
+
+! ============================================================================
+! 2. Official Platform Specs, WebExtensions Standards & Enterprise Policy Docs (Boost 4)
+! ============================================================================
+/docs/extensions/$boost=4,site=developer.chrome.com
+$boost=3,site=developer.chrome.com
+$boost=4,site=extensionworkshop.com
+/docs/Mozilla/Add-ons/$boost=4,site=developer.mozilla.org
+/microsoft-edge/extensions/$boost=4,site=learn.microsoft.com
+/w3c/webextensions^$boost=4,site=github.com
+$boost=3,site=w3.org
+$boost=3,site=chromeenterprise.google
+/chrome/a/$boost=3,site=support.google.com
+/policy-templates/$boost=3,site=mozilla.github.io
+
+! ============================================================================
+! 3. Vulnerability Databases, Security Standards & Open-Science Archives (Boost 3)
+! ============================================================================
+$boost=3,site=nvd.nist.gov
+$boost=3,site=cve.org
+$boost=3,site=cwe.mitre.org
+$boost=3,site=osv.dev
+$boost=3,site=owasp.org
+$boost=3,site=zenodo.org
+$boost=3,site=usenix.org
+$boost=3,site=eff.org
+$boost=3,site=security.mozilla.org
+/addons/$boost=3,site=blog.mozilla.org
+/security/$boost=3,site=blog.mozilla.org
+/threat-analysis-group/$boost=3,site=blog.google
+/technology/safety-security/$boost=3,site=blog.google
+$boost=2,site=arxiv.org
+/doi/$boost=2,site=dl.acm.org
+$boost=2,site=ieeexplore.ieee.org
+
+! ============================================================================
+! 4. Independent Extension Audit Tools, Security Analysts & Open MV3 Datasets (Boost 3)
+! ============================================================================
+/crxviewer/$boost=3,site=robwu.nl
+/Rob--W/crxviewer^$boost=3,site=github.com
+$boost=3,site=palant.info
+$boost=3,site=extensionmonitor.com
+$boost=3,site=chrome-stats.com
+/raidenkais-lab/free-ai-sidebar-chrome-extensions^$boost=3,site=github.com
+$boost=3,site=raidenkais-lab.github.io
+/benchmarks^$boost=3,site=blueblox.global
+/audit^$boost=3,site=blueblox.global
+/tools/extension-policy-generator^$boost=3,site=blueblox.global
+/permissions^$boost=2,site=blueblox.global
+/security^$boost=2,site=blueblox.global
+! Historical CRXcavator reports (live scanning discontinued by Cisco/Duo)
+$boost=2,site=crxcavator.io
+
+! ============================================================================
+! 5. Supply-Chain Registries & Independent Security / Browser Reporting (Boost 2)
+! ============================================================================
+$boost=2,site=deps.dev
+$boost=2,site=socket.dev
+$boost=2,site=security.snyk.io
+$boost=2,site=bleepingcomputer.com
+$boost=2,site=krebsonsecurity.com
+$boost=2,site=thehackernews.com
+$boost=2,site=arstechnica.com
+$boost=2,site=ghacks.net
+/download/$boost=2,site=heise.de
+/news/$boost=2,site=heise.de
+$boost=2,site=brave.com
+
+! ============================================================================
+! 6. Downrank PUP / Adware Download Wrappers & Low-Signal Aggregators
+! ============================================================================
+$downrank=4,site=softonic.com
+$downrank=4,site=download.cnet.com
+$downrank=4,site=uptodown.com
+$downrank=4,site=brothersoft.com
+$downrank=4,site=tucows.com
+$downrank=3,site=malavida.com
+$downrank=3,site=informer.com
+$downrank=3,site=lo4d.com
+$downrank=3,site=filehippo.com
+$downrank=3,site=pinterest.com
+$downrank=3,site=quora.com
+$downrank=2,site=medium.com
+
+! ============================================================================
+! 7. Downrank Thin Affiliate & Programmatic Chrome Extension Listicle URLs
+! ============================================================================
+/best-*-chrome-extensions*$downrank=2
+/top-*-chrome-extensions*$downrank=2
+/best-ai-chrome-extensions*$downrank=2
+/top-ai-chrome-extensions*$downrank=2
