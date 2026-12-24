@@ -1,0 +1,13 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 Raiden-Kai Michael Smith (BlueBlox)
+
+All dataset files, tables, and benchmark records under `data/` (including
+`chrome_ai_sidebars_2026_deep14.csv`, `chrome_ai_sidebars_2026_deep14.json`,
+and `census_179_extended_signals.json`, as well as the root benchmark tables
+`chrome-ai-sidebars-2026.csv`, `chrome-ai-sidebars-2026.json`, and
+`datapackage.json`) are licensed under the Creative Commons Attribution 4.0
+International License (CC-BY-4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
