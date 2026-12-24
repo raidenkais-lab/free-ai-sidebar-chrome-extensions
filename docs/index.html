@@ -92,6 +92,9 @@
     .pill.ok { background: var(--emerald-bg); border-color: var(--emerald-border); color: var(--emerald); }
     .pill.warn { background: var(--amber-bg); border-color: var(--amber-border); color: var(--amber); }
     .pill.slate { background: var(--surface-alt); border-color: var(--border-strong); color: var(--ink); }
+    .mv3-summary-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; border: 1px solid var(--cobalt-border); background: var(--cobalt-tint); color: var(--cobalt); text-decoration: none; }
+    .mv3-summary-pill.warn { border-color: var(--amber-border); background: var(--amber-bg); color: var(--amber); }
+    .mv3-summary-pill:hover { text-decoration: underline; }
     .status-note { padding: 14px 16px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); font-size: 13px; color: var(--ink-secondary); margin-bottom: 14px; display: none; }
     footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12px; color: var(--ink-muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
   </style>
@@ -176,10 +179,10 @@
         <div class="badge-preview-box">
           <div style="font-size:12px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:0.04em;">Selected Extension</div>
           <div id="badgeTargetName" style="font-size:16px;font-weight:700;margin-top:4px;">BlueBlox AI Sidebar (v1.0.5)</div>
-          <div id="badgeTargetMeta" style="font-size:12px;color:var(--ink-muted);margin-top:2px;">1.18 MB signed | 5+1 MV3 perms | Native sidePanel: Yes | 0 sensitive perms</div>
+          <div id="badgeTargetMeta" style="font-size:12px;color:var(--ink-muted);margin-top:2px;">1.18 MB compressed signed ZIP (1,238,233 B) | 5+1 MV3 perms | Native sidePanel: Yes | 0 sensitive perms</div>
           <div class="badge-svg-slot" id="badgeSvgSlot"></div>
           <div style="font-size:12px;color:var(--ink-muted);">
-            Live SVG endpoint: <code id="badgeUrlDisplay">https://blueblox.global/badge/mv3/blueblox.svg</code>
+            <span id="badgeUrlLabel">Live SVG endpoint:</span> <code id="badgeUrlDisplay">https://blueblox.global/badge/mv3/blueblox.svg</code>
           </div>
         </div>
         <div>
@@ -243,6 +246,38 @@
       'use strict';
 
       var SENSITIVE_PERMS = ['tabs', 'cookies', 'webRequest', 'debugger', 'clipboardRead', 'userScripts'];
+      var LIVE_BADGE_SLUGS_BY_CWS_ID = {
+        'jdjehhhgpdkjlppnfhdcakabingjpodg': 'blueblox',
+        'difoiogjjojoaoomphldepapgpbgkhkb': 'sider',
+        'bpoadfkcbjbfhfodiogcnhhhpibjhbnh': 'immersive-translate',
+        'ofpnmcalabcbjgholdjcjblkibolbppb': 'monica',
+        'nmmicjeknamkfloonkhhcjmomieiodli': 'glasp-youtube-summary',
+        'becfinhbfclcgokjlobojlnldbfillpf': 'aitopia',
+        'camppjleccjaphfdbohjdohecfnoikec': 'merlin',
+        'mhnlakgilnojmhinhkckjpncpbhabphi': 'maxai',
+        'cbapcdnkcgiajboppakkhjmdolbkinge': 'chatbotsplace',
+        'pdnenlnelpdomajfejgapbdpmjkfpjkp': 'jetwriter',
+        'blillmbchncajnhkjfdnincfndboieik': 'glasp',
+        'fnmihdojmnkclgjpcoonokmkhjpjechg': 'smart-sidebar',
+        'baecjmoceaobpnffgnlkloccenkoibbb': 'notegpt',
+        'jfgfiigpkhlkbnfnbobbkinehhfdhndo': 'page-assist',
+        'bmhcbmnbenmcecpmpepghooflbehcack': 'liner',
+        'eanggfilgoajaocelnaflolkadkeghjp': 'harpa',
+        'dfbnddndcmilnhdfmmaolepiaefacnpo': 'deepsider',
+        'cdcpabkolgalpgeingbdcebojebfelgb': 'eightify',
+        'inhcgfpbfdjbjogdfjbclgolkmhnooop': 'ai-sidebar-for-deepseek',
+        'bjcngahpcjeililljmfegmlanlpgibdi': 'dassi',
+        'iaakpnchhognanibcahlpcplchdfmgma': 'chathub',
+        'mnpdbmgpebfihcndnpgdaihnkmloclkd': 'chatglm-autoglm',
+        'hajphibbdloomfdkeoejchiikjggnaif': 'questionai',
+        'bchkdkhfodkkpohjhabdgfhpgjkkgfhg': 'answerai',
+        'cbgecfllfhmmnknmamkejadjmnmpfjmp': 'calmai-summarize',
+        'bdiifdefkgmcblbcghdlonllpjhhjgof': 'kiss-translator',
+        'hdapplggdhndkblofffknpmnnnnbncbn': 'kortex-notebooklm',
+        'cmnlolelipjlhfkhpohphpedmkfbobjc': 'glarity',
+        'aedglnfjjccpifohekdeoogffomjcikm': 'solvelyai',
+        'ocbklpkcikpidkleacbohkobinlilgbd': 'ai-summary-for-youtube'
+      };
       var BLUEBLOX_BASELINE = {
         rank: 0,
         slug: 'blueblox',
@@ -251,9 +286,10 @@
         version: '1.0.5',
         users: null,
         sizeRaw: '1.18 MB',
-        uncompressedTotalMb: 1.18,
+        signedZipBytes: 1238233,
+        uncompressedTotalMb: null,
         usesNativeSidePanel: true,
-        permissions: ['sidePanel', 'storage', 'activeTab', 'scripting', 'contextMenus'],
+        permissions: ['sidePanel', 'contextMenus', 'storage', 'scripting', 'alarms'],
         optionalPermissions: ['identity'],
         injectsSerpOverlays: false,
         hasSentimentPreGateSplit: false,
@@ -288,11 +324,32 @@
           .replace(/"/g, '&quot;');
       }
 
-      function toSlug(ext) {
-        if (ext.slug) return ext.slug;
-        var clean = String(ext.name || ext.cwsId || 'extension').toLowerCase().split(/[:\-|(]/)[0].trim();
-        var slug = clean.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-        return slug || String(ext.cwsId || 'extension').slice(0, 12);
+      function getLiveBadgeSlug(ext) {
+        if (!ext || !ext.cwsId) return null;
+        return Object.prototype.hasOwnProperty.call(LIVE_BADGE_SLUGS_BY_CWS_ID, ext.cwsId)
+          ? LIVE_BADGE_SLUGS_BY_CWS_ID[ext.cwsId]
+          : null;
+      }
+
+      function formatSizeSummary(ext) {
+        if (ext.uncompressedTotalMb != null) {
+          return (ext.sizeRaw || 'n/a') + ' signed (' + ext.uncompressedTotalMb + ' MB unpacked)';
+        }
+        return (ext.sizeRaw || 'n/a') + ' compressed signed ZIP' +
+          (ext.signedZipBytes ? ' (' + ext.signedZipBytes.toLocaleString('en-US') + ' B)' : '');
+      }
+
+      function formatValueSummary(ext) {
+        var perms = ext.permissions || [];
+        var opt = ext.optionalPermissions || [];
+        var sizeLabel = ext.sizeRaw || (ext.uncompressedTotalMb != null ? ext.uncompressedTotalMb + ' MB' : 'n/a');
+        return sizeLabel + ' | ' + perms.length + (opt.length ? '+' + opt.length : '') + ' perms' + (ext.usesNativeSidePanel ? '' : ' | no sidePanel');
+      }
+
+      function escMdCell(str) {
+        return String(str == null ? '' : str)
+          .replace(/\|/g, '\\|')
+          .replace(/\r?\n/g, ' ');
       }
 
       function allPerms(ext) {
@@ -324,25 +381,35 @@
 
       function renderBadgePanel(ext) {
         state.selected = ext;
-        var slug = toSlug(ext);
+        var liveSlug = getLiveBadgeSlug(ext);
         var perms = ext.permissions || [];
         var opt = ext.optionalPermissions || [];
         var sens = allPerms(ext).filter(function (p) { return SENSITIVE_PERMS.indexOf(p) !== -1; });
-        var badgeUrl = 'https://blueblox.global/badge/mv3/' + encodeURIComponent(slug) + '.svg';
         var reportUrl = 'https://blueblox.global/benchmarks/chrome-ai-sidebars-2026';
-        var valueText = (ext.sizeRaw || (ext.uncompressedTotalMb + ' MB')) + ' | ' + perms.length + (opt.length ? '+' + opt.length : '') + ' perms' + (ext.usesNativeSidePanel ? '' : ' | no sidePanel');
-        var colorHex = sens.length === 0 && ext.usesNativeSidePanel ? '#1D4ED8' : '#B45309';
+        var valueText = formatValueSummary(ext);
+        var isClean = sens.length === 0 && ext.usesNativeSidePanel;
+        var colorHex = isClean ? '#1D4ED8' : '#B45309';
 
         document.getElementById('badgeTargetName').textContent = ext.name + (ext.version ? ' (v' + ext.version + ')' : '');
         document.getElementById('badgeTargetMeta').textContent =
-          (ext.sizeRaw || 'n/a') + ' signed (' + (ext.uncompressedTotalMb || 0) + ' MB unpacked) | ' +
+          formatSizeSummary(ext) + ' | ' +
           perms.length + ' req + ' + opt.length + ' opt perms | Native sidePanel: ' + (ext.usesNativeSidePanel ? 'Yes' : 'No') +
           ' | Sensitive: ' + (sens.length ? sens.join(', ') : 'None');
-        document.getElementById('badgeSvgSlot').innerHTML = buildBadgeSvg('MV3 Audit', valueText, colorHex);
-        document.getElementById('badgeUrlDisplay').textContent = badgeUrl;
 
-        var md = '[![MV3 Audit: ' + ext.name + '](' + badgeUrl + ')](' + reportUrl + ')';
-        document.getElementById('badgeMarkdown').value = md;
+        if (liveSlug) {
+          var badgeUrl = 'https://blueblox.global/badge/mv3/' + encodeURIComponent(liveSlug) + '.svg';
+          document.getElementById('badgeSvgSlot').innerHTML = buildBadgeSvg('MV3 Audit', valueText, colorHex);
+          document.getElementById('badgeUrlLabel').textContent = 'Live SVG endpoint:';
+          document.getElementById('badgeUrlDisplay').textContent = badgeUrl;
+          document.getElementById('badgeMarkdown').value = '[![MV3 Audit: ' + ext.name + '](' + badgeUrl + ')](' + reportUrl + ')';
+        } else {
+          document.getElementById('badgeSvgSlot').innerHTML =
+            '<a class="mv3-summary-pill' + (isClean ? '' : ' warn') + '" href="' + reportUrl + '" target="_blank" rel="noopener noreferrer">' +
+            'MV3 Census Summary &middot; ' + esc(valueText) + '</a>';
+          document.getElementById('badgeUrlLabel').textContent = 'Canonical census report (live SVG badges published for BlueBlox + top 29 >=100k cohort):';
+          document.getElementById('badgeUrlDisplay').textContent = reportUrl;
+          document.getElementById('badgeMarkdown').value = '[MV3 Census Summary: ' + ext.name + ' (' + valueText + ')](' + reportUrl + ') (BlueBlox 2026 179-CRX3 Census, CC-BY-4.0)';
+        }
       }
 
       function matchesFilter(ext) {
@@ -460,14 +527,22 @@
 
       document.getElementById('copyHtmlBtn').addEventListener('click', function () {
         var ext = state.selected || BLUEBLOX_BASELINE;
-        var badgeUrl = document.getElementById('badgeUrlDisplay').textContent;
-        var htmlSnippet = '<a href="https://blueblox.global/benchmarks/chrome-ai-sidebars-2026"><img src="' + badgeUrl + '" alt="MV3 Audit: ' + ext.name + '" /></a>';
+        var liveSlug = getLiveBadgeSlug(ext);
+        var reportUrl = 'https://blueblox.global/benchmarks/chrome-ai-sidebars-2026';
+        var htmlSnippet;
+        if (liveSlug) {
+          var badgeUrl = 'https://blueblox.global/badge/mv3/' + encodeURIComponent(liveSlug) + '.svg';
+          htmlSnippet = '<a href="' + reportUrl + '"><img src="' + badgeUrl + '" alt="MV3 Audit: ' + esc(ext.name) + '" /></a>';
+        } else {
+          var summary = formatValueSummary(ext);
+          htmlSnippet = '<a href="' + reportUrl + '">MV3 Census Summary: ' + esc(ext.name) + ' (' + esc(summary) + ')</a>';
+        }
         copyText(htmlSnippet, 'HTML');
       });
 
       document.getElementById('copyCitationBtn').addEventListener('click', function () {
         var ext = state.selected || BLUEBLOX_BASELINE;
-        var row = '| ' + ext.name + ' | ' + (ext.sizeRaw || '') + ' (' + ext.uncompressedTotalMb + ' MB unpacked) | ' +
+        var row = '| ' + escMdCell(ext.name) + ' | ' + escMdCell(formatSizeSummary(ext)) + ' | ' +
           (ext.permissions || []).length + ' req / ' + (ext.optionalPermissions || []).length + ' opt | ' +
           (ext.usesNativeSidePanel ? 'Yes' : 'No') + ' | Source: BlueBlox 2026 MV3 Census (CC-BY-4.0, https://blueblox.global/benchmarks/chrome-ai-sidebars-2026) |';
         copyText(row, 'CC-BY-4.0 row');
